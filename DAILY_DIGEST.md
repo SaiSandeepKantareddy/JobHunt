@@ -1,49 +1,34 @@
 # Daily AI/ML job shortlist
 
-Generated: 2026-11-28T04:44:35+00:00
-Matches: **125** · New since last run: **8**
+Generated: 2026-11-29T03:45:23+00:00
+Matches: **124** · New since last run: **5**
 
 Open `index.html` through a web server for filters and private browser-only tracking.
 
 ## Best new matches
 
-### 82 · [AWS GenAI Lead AI/ML Engineer Remote or Office-Based in MN/DC]() — UnitedHealth Group
+### 76 · [Machine Learning (ML) Engineer]() — Fusemachines
 
-Eden Prairie, Minnesota, USA · Agentic AI · 2026-11-27T20:52:28Z  
-Role match: ml engineer, genai; Core match: generative ai, genai, llm, rag, agentic ai
+Location not listed · Agentic AI · 2026-11-26T18:30:59Z  
+Role match: machine learning; Core match: llm, rag, reranking, langchain, langgraph
 
-### 76 · [Tech Lead Generative AI]() — Nagarro
+### 69 · [Staff AI Engineer (Remote Eligible)]() — Discover
 
-Location not listed · Agentic AI · 2026-11-24T17:31:10Z  
-Role match: generative ai; Core match: generative ai, genai, llm, rag, langchain
+Location not listed · Agentic AI · 2026-11-20T04:32:04Z  
+Role match: ai engineer; Core match: large language model, llm, rag, agentic ai, multi-agent
 
-### 52 · [Staff Software Engineer (Agentic Tools)]() — Cribl
+### 58 · [Senior Machine Learning Engineer, Shield]() — Box
 
-United States · Agentic AI · 2026-11-28T00:08:08Z  
-Role match: agentic; Core match: llm, mcp
+Redwood City, California, USA · Machine Learning · 2026-11-21T21:07:35Z  
+Role match: machine learning; Core match: generative ai, embeddings
 
-### 48 · [Senior AI Engineer]() — EPAM Systems
+### 47 · [Senior AI Engineer / Senior Algorithm Engineer]() — Xnurta
 
-Location not listed · RAG & Retrieval · 2026-11-17T19:31:42Z  
-Role match: ai engineer; Core match: llm, rag
+Campbell, CA · Agentic AI · 2026-11-25T22:44:26Z  
+Role match: ai engineer; Core match: multi-agent
 
-### 46 · [Senior Software Engineer II, Agentic Apps]() — Kit (formerly ConvertKit)
+### 41 · [Principal Software Engineer, Agentic AI]() — AMD (Advanced Micro Devices)
 
-Location not listed · Agentic AI · 2026-11-25T03:32:23Z  
-Role match: agentic; Core match: agentic ai, mcp
-
-### 40 · [Senior Software Engineer (Agentic)]() — Prove
-
-United States · Agentic AI · 2026-11-28T00:16:16Z  
-Role match: agentic; Stack match: aws, distributed systems
-
-### 40 · [Senior Machine Learning Engineer (Search)]() — Nextdoor
-
-United States · AI / ML Platform · 2026-11-28T00:13:32Z  
-Role match: machine learning; Stack match: model serving, nlp
-
-### 36 · [Senior Manager Applied AI/ML Science, Product and Operations]() — lululemon athletica
-
-Seattle, Washington, USA · Machine Learning · 2026-11-26T21:01:07Z  
-Role match: applied ai; Target relocation market: TX, CA, or WA
+Austin, Texas, USA · Agentic AI · 2026-11-28T20:58:25Z  
+Role match: agentic; Core match: agentic ai
 
