@@ -1,64 +1,69 @@
 # Daily AI/ML job shortlist
 
-Generated: 2026-11-30T04:15:34+00:00
-Matches: **126** · New since last run: **11**
+Generated: 2026-12-01T11:52:47+00:00
+Matches: **133** · New since last run: **12**
 
 Open `index.html` through a web server for filters and private browser-only tracking.
 
 ## Best new matches
 
-### 69 · [Hiring | Senior Data Architect (with Generative AI) | Remote | Independent Visa only]() — TMS
+### 82 · [Principal AI Strategist | Senior Agentic AI Engineer | Forward Deployed AI Engineer]() — Digitech Services
 
-Location not listed · Agentic AI · 2026-11-23T17:31:11Z  
-Role match: generative ai; Core match: generative ai, rag, vector search, langchain, langgraph
+Dallas, Texas, USA · Agentic AI · 2026-11-30T16:54:13Z  
+Role match: ai engineer, agentic; Core match: llm, agentic ai, ai agent, multi-agent, langgraph
 
-### 65 · [Senior Manager of Machine Learning Engineering Management]() — ServiceNow
+### 77 · [Senior Agentic AI Engineer]() — Synthlane
 
-Santa Clara, CA, United States · Agentic AI · 2026-11-30T00:18:55Z  
-Role match: machine learning; Core match: genai, rag, retrieval augmented generation, vector search, embeddings
+Location not listed · Agentic AI · 2026-12-01T01:31:29Z  
+Role match: ai engineer, agentic; Core match: llm, agentic ai, multi-agent, langgraph, mcp
 
-### 60 · [Senior AI Engineer]() — Protecht
+### 74 · [Senior GenAI Engineer]() — Trimble
 
-Location not listed · Agentic AI · 2026-11-20T15:31:37Z  
-Role match: ai engineer; Core match: llm, rag, multi-agent, mcp
+Germany - Remote · Agentic AI · 2026-11-26T00:00:00Z  
+Role match: genai; Core match: genai, llm, rag, agentic ai, ai agent
 
-### 55 · [Senior AI/ML Engineer]() — True Talent Solutions Partners
+### 69 · [Machine Learning Engineer (Remote or Relocation to Montenegro)]() — Libertex Group
 
-San Francisco · RAG & Retrieval · 2026-11-29T17:39:33Z  
-Role match: ml engineer; Core match: llm, rag, vector search
+Location not listed · Agentic AI · 2026-11-25T23:31:33Z  
+Role match: machine learning; Core match: genai, rag, langchain, langgraph, mcp
 
-### 52 · [Senior Machine Learning Engineer (Assistance Foundations)]() — Airbnb
+### 62 · [AI Engineer/Lead]() — Techridge, Inc.
 
-United States · Agentic AI · 2026-11-30T00:03:27Z  
-Role match: machine learning; Core match: llm, rag
+Dallas, Texas, USA · Agentic AI · 2026-11-30T18:06:36Z  
+Role match: ai engineer; Core match: genai, llm, rag, agentic ai
 
-### 52 · [AI Engineer (Remote - Contractor)]() — Masabi
+### 62 · [Senior Engineering Manager, Agentic AI Security]() — Uber
 
-Romania · RAG & Retrieval · 2026-11-26T16:44:43Z  
-Role match: ai engineer; Core match: llm, mcp
+Sunnyvale, CA, United States · Agentic AI · 2026-11-30T00:00:00Z  
+Role match: agentic; Core match: llm, retrieval augmented generation, agentic ai, mcp
 
-### 47 · [Senior Software Engineer (Agentic Engineering)]() — Headway
+### 55 · [Senior Machine Learning Engineer]() — SAPITBusinessSysteme
 
-United States · Agentic AI · 2026-11-30T00:12:15Z  
-Role match: agentic; Core match: llm
+Palo Alto, CA, us · Agentic AI · 2026-12-01T04:36:57Z  
+Role match: machine learning; Core match: agentic ai
 
-### 43 · [Applied AI Engineering Lead]() — Peregrine
+### 51 · [Principal Machine Learning Engineer]() — Zscaler
 
-San Francisco, United States · GenAI / LLM · 2026-11-30T00:16:09Z  
-Role match: applied ai; Core match: llm
+Bellevue, Washington, USA; Santa Clara, California, USA · AI / ML Platform · 2026-12-01T03:37:16Z  
+Role match: machine learning; Core match: llm
 
-### 42 · [Senior Staff Machine Learning Engineer (Ads Ranking)]() — Reddit
+### 46 · [Principal AI Engineer - Aerospace & Defense]() — IFS
 
-United States · RAG & Retrieval · 2026-11-30T00:17:27Z  
-Role match: machine learning; Stack match: python, pytorch, tensorflow
+Itasca, Illinois, us · Agentic AI · 2026-11-30T18:42:10Z  
+Role match: ai engineer; Core match: rag, retrieval augmented generation
 
-### 38 · [Senior Machine Learning Engineer]() — ServiceNow
+### 44 · [Principal Machine Learning Engineer]() — Cisco
 
-Santa Clara, CA, United States · Machine Learning · 2026-11-30T00:19:02Z  
-Role match: machine learning; Stack match: python
+San Jose, California · Agentic AI · 2026-11-30T00:00:00Z  
+Role match: machine learning; Stack match: kubernetes, model serving, fine-tuning, distributed systems
 
-### 36 · [Staff Machine Learning Engineer (Ads Lightweight Ranking)]() — Pinterest
+### 43 · [Principal Machine Learning Engineer, Ads Quality]() — Pinterest
 
-United States; San Francisco, United States · Machine Learning · 2026-11-30T00:16:38Z  
-Role match: machine learning; Target relocation market: TX, CA, or WA
+San Francisco, CA, US; Palo Alto, CA, US · RAG & Retrieval · 2026-11-30T19:36:50Z  
+Role match: machine learning; Core match: embeddings
+
+### 42 · [Tech Lead Manager, Machine Learning, Growth and Marketing   ]() — Chime
+
+San Francisco, CA, USA · Machine Learning · 2026-12-01T01:32:08Z  
+Role match: machine learning; Stack match: python, aws, nlp
 
