@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T03:57:53+00:00",
+  "generated_at": "2026-12-07T04:17:11+00:00",
   "source": "freehire.me public API",
-  "count": 130,
-  "new_count": 8,
+  "count": 128,
+  "new_count": 10,
   "warnings": [],
   "jobs": [
     {
@@ -53,7 +53,7 @@
       "description": "*Genesis10 is currently seeking a Senior Generative AI Engineer - Remote position with a Global Law Firm located in New York, NY. This is a direct hire opportunity.* This role joins the AI Acceleration Team, collaborating with engineers, data scientists, and legal domain experts to advance production AI systems. The ideal candidate will own the full lifecycle of LLM-powered products from rapid prototyping through deployment, designing multi-step agent workflows and extracting intelligence from complex legal documents under real-world latency and cost constraints. *Responsibilities:* * Own production AI systems end-to-end by designing, buildin…",
       "experience_years_min": 1,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "enterprise-architect-java-net-generative-ai-agentic-ai-full-time-amaze-systems-inc-iig7o2yk",
@@ -585,51 +585,6 @@
       "is_new": false
     },
     {
-      "id": "principal-ai-engineer-agent-memory-context-engineering-mymoose-syqnnvdx",
-      "title": "Principal AI Engineer - Agent Memory & Context Engineering",
-      "company": "mymoose",
-      "location": "US - CA - San Francisco",
-      "work_mode": "not specified",
-      "posted_at": "2026-11-23T00:00:00Z",
-      "url": "",
-      "source": "workday",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Agentic AI",
-      "score": 71,
-      "why": [
-        "Role match: ai engineer",
-        "Core match: llm, agentic ai, multi-agent, embeddings, reranking",
-        "Stack match: python, pytorch, aws, fine-tuning, distributed systems",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "agentic-ai",
-        "ai",
-        "aws",
-        "cybersecurity",
-        "distributed-systems",
-        "embeddings",
-        "fine-tuning",
-        "llm",
-        "machine-learning",
-        "python",
-        "pytorch",
-        "risk-assessment",
-        "sglang",
-        "vllm",
-        "vulnerability-management"
-      ],
-      "description": "Our Engineering organisation is scaling its AI Engineering capabilities under new leadership, creating an opportunity to build the next generation of AI at Rapid7. We’re looking for Principal AI Engineers to join us and help shape what comes next by defining and influencing the technical direction of our LLM and agentic AI systems. As a Principal AI Engineer, you’ll raise the bar for engineering standards, and build truly cutting edge greenfield solutions that deliver real impact for our Global customers. Through your technical leadership and mentoring, you’ll help shape our product and platform investments and influence how we build and scal…",
-      "experience_years_min": 3,
-      "salary": null,
-      "is_new": false
-    },
-    {
       "id": "senior-ai-engineer-air-yeefinuo",
       "title": "Senior AI Engineer",
       "company": "Air",
@@ -875,50 +830,6 @@
       "is_new": false
     },
     {
-      "id": "senior-software-development-engineer-agentic-evals-team-zillow-group-ittnrugn",
-      "title": "Senior Software Development Engineer, Agentic Evals Team",
-      "company": "Zillow Group",
-      "location": "United States",
-      "work_mode": "remote",
-      "posted_at": "2026-12-04T00:41:34Z",
-      "url": "",
-      "source": "himalayas",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Agentic AI",
-      "score": 67,
-      "why": [
-        "Role match: agentic",
-        "Core match: llm, agentic ai, langchain, langgraph, mcp",
-        "Stack match: databricks, mlflow, multimodal",
-        "Remote US/North America — verify eligibility"
-      ],
-      "skills": [
-        "agentic-ai",
-        "ai",
-        "api",
-        "cloud",
-        "databricks",
-        "incident-response",
-        "langchain",
-        "langgraph",
-        "langsmith",
-        "llm",
-        "machine-learning",
-        "mcp",
-        "mlflow",
-        "observability"
-      ],
-      "description": "About the team -------------- The Agentic AI team at Zillow is transforming the real estate industry by helping millions of people use AI assistants to find their next home. We are building always-on AI experiences that combine personalized user insights with Zillow’s deep real estate knowledge. The Agentic Evals team focuses on one of the hardest parts of building AI experiences: measuring quality. We build evaluation frameworks, tracing systems, observability tools, and feedback loops that help teams understand what works, identify failure modes, and continuously improve AI assistant behavior. Our work ensures Zillow’s AI agents remain trus…",
-      "experience_years_min": 4,
-      "salary": null,
-      "is_new": false
-    },
-    {
       "id": "senior-software-development-engineer-agentic-evals-team-zillow-zxc5bsyg",
       "title": "Senior Software Development Engineer, Agentic Evals Team",
       "company": "Zillow",
@@ -947,7 +858,6 @@
         "api",
         "cloud",
         "databricks",
-        "incident-response",
         "langchain",
         "langgraph",
         "langsmith",
@@ -1101,7 +1011,7 @@
       "description": "The Senior AI/ML Engineer is a hands-on builder who owns the highest-complexity agentic and LLM-enabled work in the Finance Shared Services pillar. This role designs and implements multi-agent systems, intelligent document processing at scale, and advanced predictive or generative solutions that extend the program beyond traditional RPA. The Senior AI/ML Engineer mentors AI/ML Engineers, partners tightly with the Solution Architect, and represents the pillar in cross-program AI practice forums. *Key Responsibilities:* * Lead design and implementation of high-complexity agentic and LLM-enabled solutions, including UiPath Maestro-based orchestr…",
       "experience_years_min": 4,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "sr-staff-applied-ai-engineer-gtm-zscaler-wx2xptaf",
@@ -1393,54 +1303,104 @@
       "is_new": false
     },
     {
-      "id": "senior-manager-of-machine-learning-engineering-management-servicenow-5ypsupkp",
-      "title": "Senior Manager of Machine Learning Engineering Management",
-      "company": "ServiceNow",
-      "location": "Santa Clara, CA, United States",
-      "work_mode": "not specified",
-      "posted_at": "2026-11-30T00:18:55Z",
+      "id": "lead-ai-ml-engineer-remote-unitedhealth-group-6durxh4n",
+      "title": "Lead AI/ML Engineer - Remote",
+      "company": "UnitedHealth Group",
+      "location": "Eden Prairie, Minnesota, USA",
+      "work_mode": "remote",
+      "posted_at": "2026-12-06T16:05:24Z",
       "url": "",
-      "source": "wttj",
+      "source": "dice",
       "countries": [
         "us"
       ],
       "regions": [
         "north_america"
       ],
-      "family": "Agentic AI",
-      "score": 65,
+      "family": "AI / ML Platform",
+      "score": 63,
       "why": [
-        "Role match: machine learning",
-        "Core match: genai, rag, retrieval augmented generation, vector search, embeddings",
-        "Stack match: python, distributed systems",
-        "Target relocation market: TX, CA, or WA"
+        "Role match: ml engineer",
+        "Core match: generative ai, rag, retrieval augmented generation",
+        "Stack match: python, pytorch, tensorflow, kubernetes, azure",
+        "Remote US/North America — verify eligibility"
       ],
       "skills": [
-        "agentic-ai",
         "ai",
+        "analytics",
+        "automation",
+        "aws",
+        "azure",
+        "ci-cd",
         "cloud",
-        "cloud-native",
-        "distributed-systems",
-        "elasticsearch",
-        "embeddings",
+        "containerization",
+        "cybersecurity",
+        "data-analytics",
+        "data-ingestion",
+        "docker",
+        "feature-engineering",
+        "gcp",
         "generative-ai",
-        "java",
+        "kubernetes",
         "llm",
         "machine-learning",
-        "microservices",
-        "observability",
-        "opensearch",
-        "python",
-        "rag",
-        "recommendation-systems",
-        "saas",
-        "semantic-search",
-        "servicenow"
+        "mlops",
+        "prompt-engineering"
       ],
-      "description": "* We are looking for a Senior Manager of Machine Learning Engineering to lead a team building the next generation of AI Search and Retrieval capabilities that power intelligent experiences across the ServiceNow platform including Conversational and Agentic experiences * You will lead engineers and machine learning practitioners responsible for designing and delivering highly scalable search, retrieval, ranking, recommendation, and RAG (Retrieval-Augmented Generation) systems that enable users to discover information, generate insights, and accomplish work more effectively * This leader will collaborate closely with Product Management, Applied…",
-      "experience_years_min": 3,
+      "description": "Optum Tech is a global leader in health care innovation. Our teams develop cutting-edge solutions that help people live healthier lives and help make the health system work better for everyone. From advanced data analytics and AI to cybersecurity, we use innovative approaches to solve some of health care's most complex challenges. Your contributions here have the potential to change lives. Ready to build the next breakthrough? Join us in making healthcare work better for everyone through people-led, responsible AI while *Caring. Connecting. Growing together.* As a Lead AI/ML Engineer within Optum Tech UHC Technology supporting UHC Medicare & …",
+      "experience_years_min": 1,
       "salary": null,
-      "is_new": false
+      "is_new": true
+    },
+    {
+      "id": "lead-ai-ml-engineer-minneapolis-or-chicago-preferred-remote-considered-unitedhealth-group-i73s2u2b",
+      "title": "Lead AI/ML Engineer - Minneapolis or Chicago Preferred, Remote Considered",
+      "company": "UnitedHealth Group",
+      "location": "Minneapolis, Minnesota, USA",
+      "work_mode": "remote",
+      "posted_at": "2026-12-06T16:05:06Z",
+      "url": "",
+      "source": "dice",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "AI / ML Platform",
+      "score": 63,
+      "why": [
+        "Role match: ml engineer",
+        "Core match: generative ai, rag, retrieval augmented generation",
+        "Stack match: python, pytorch, tensorflow, kubernetes, azure",
+        "Remote US/North America — verify eligibility"
+      ],
+      "skills": [
+        "ai",
+        "analytics",
+        "api",
+        "automation",
+        "aws",
+        "azure",
+        "ci-cd",
+        "cloud",
+        "cloud-native",
+        "containerization",
+        "cybersecurity",
+        "data-analytics",
+        "data-engineering",
+        "data-pipelines",
+        "data-science",
+        "docker",
+        "event-driven-architecture",
+        "gcp",
+        "generative-ai",
+        "kafka"
+      ],
+      "description": "Optum Tech is a global leader in health care innovation. Our teams develop cutting-edge solutions that help people live healthier lives and help make the health system work better for everyone. From advanced data analytics and AI to cybersecurity, we use innovative approaches to solve some of health care's most complex challenges. Your contributions here have the potential to change lives. Ready to build the next breakthrough? Join us in making healthcare work better for everyone through people-led, responsible AI while *Caring. Connecting. Growing together.* The Platform, AI & Integration (PAII) team leads the design, delivery, and enterpris…",
+      "experience_years_min": 2,
+      "salary": null,
+      "is_new": true
     },
     {
       "id": "lead-ai-ml-engineer-remote-uhc-medicare-retirement-pmoh2eb3",
@@ -1912,7 +1872,7 @@
       "description": "The AI Engineer is a software-first, systems-minded engineer experienced in taking generative AI concepts, agentic workflows, and automated pipelines from prototype to scalable, production-grade cloud services. In this role, you will bridge traditional backend/full-stack engineering and modern AI infrastructure—focusing on reliability, API orchestration, data flow, and evaluation rather than isolated scripting or low-level algorithm design from scratch. We are looking for an engineer who treats AI as an engineering discipline: leveraging managed cloud AI platforms, robust SDKs, structured outputs, and automated testing to build secure, mainta…",
       "experience_years_min": 3,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "lead-software-engineer-ai-platform-cadence-design-systems-j743tjbj",
@@ -1955,7 +1915,7 @@
       "description": "--------------------------------------------------------------------------------------------------------------- *At Cadence, we hire and develop leaders and innovators who want to make an impact on the world of technology.* --------------------------------------------------------------------------------------------------------------- If you are an individual who enjoys an exciting, fast-moving environment and daily technical challenges as much as we do, this role will be a great fit for you. We are currently looking for an LLM/ML engineer who will be a key contributor in building scalable and resilient Agentic AI solutions. Key Qualifications…",
       "experience_years_min": null,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "senior-staff-engineer-java-test-engineering-applied-ai-hybrid-geico-lwdhh7pb",
@@ -2383,7 +2343,7 @@
       "description": "Responsibilities: Since *H-E-B Digital Technology’s inception* , we’ve been investing heavily in our customers’ digital experience, reinventing how they find inspiration from food, make food decisions, and ultimately get food into their homes. This is an exciting time to join H-E-B Digital—we’re using the best available technologies to deliver modern, engaging, reliable, and scalable experiences to meet the needs of our growing audience. Once you’re eligible, you’ll become an Owner in the company, so we’re looking for commitment, hard work, and focus on quality and Customer service. “Partner owned” means our most important resources—People— d…",
       "experience_years_min": 8,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "senior-machine-learning-engineer-applied-intelligence-anduril-industries-ntsu6d5i",
@@ -2425,10 +2385,10 @@
         "erp",
         "event-driven-architecture",
         "gpu",
-        "incident-response",
         "iot",
         "itar",
-        "kubeflow"
+        "kubeflow",
+        "kubernetes"
       ],
       "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, senso…",
       "experience_years_min": 6,
@@ -2563,7 +2523,6 @@
         "api",
         "distributed-systems",
         "embeddings",
-        "incident-response",
         "llm",
         "machine-learning",
         "observability",
@@ -2576,104 +2535,54 @@
       "is_new": false
     },
     {
-      "id": "principal-ai-engineer-model-optimization-inference-mymoose-wuzxrnnp",
-      "title": "Principal AI Engineer - Model Optimization & Inference",
-      "company": "mymoose",
-      "location": "US - CA - San Francisco",
+      "id": "data-engineer-lead-capital-group-qa5yrmbi",
+      "title": "Lead Data & AI Engineer",
+      "company": "Capital Group",
+      "location": "Los Angeles, United States",
       "work_mode": "not specified",
-      "posted_at": "2026-11-23T00:00:00Z",
+      "posted_at": "2026-12-04T07:20:37Z",
       "url": "",
-      "source": "workday",
+      "source": "efinancialcareers",
       "countries": [
         "us"
       ],
       "regions": [
         "north_america"
       ],
-      "family": "Agentic AI",
-      "score": 58,
+      "family": "Machine Learning",
+      "score": 57,
       "why": [
         "Role match: ai engineer",
-        "Core match: llm, agentic ai",
-        "Stack match: python, pytorch, aws, fine-tuning, lora",
+        "Core match: llm, model context protocol, mcp",
+        "Stack match: python, databricks, aws",
         "Target relocation market: TX, CA, or WA"
       ],
       "skills": [
+        "acceptance-criteria",
         "agentic-ai",
+        "agile",
         "ai",
+        "airflow",
+        "api",
         "aws",
-        "cloud",
-        "cuda",
-        "cybersecurity",
-        "deepspeed",
-        "distributed-systems",
-        "distributed-training",
-        "fine-tuning",
-        "gpu",
+        "ci-cd",
+        "data-engineering",
+        "data-modeling",
+        "data-quality",
+        "databricks",
+        "datadog",
+        "dbt",
+        "delta-lake",
+        "incident-investigation",
+        "lakehouse",
         "llm",
-        "machine-learning",
-        "python",
-        "pytorch",
-        "quantization",
-        "risk-assessment",
-        "sglang",
-        "tensorrt",
-        "triton"
+        "mcp",
+        "observability"
       ],
-      "description": "Our Engineering organisation is scaling its AI Engineering capabilities under new leadership, creating an opportunity to shape the next generation of AI at Rapid7. We’re looking for Principal AI Engineers to define and influence the technical direction of our LLM and agentic AI systems across the organisation. You’ll tackle our most complex technical challenges, establish architectural principles and engineering standards, and drive greenfield innovation that delivers meaningful impact for our global customers. Through technical leadership and mentoring, you’ll shape strategic product and platform investments and influence how we build and sc…",
-      "experience_years_min": 3,
+      "description": "Discover your potential. Build your legacy. Go the distance with Capital Group At Capital Group, we go the distance - for our people, our clients, and each other. As a global, privately held firm with more than 95 years of history, we believe meaningful careers, like meaningful investing, are built over the long term. That's why we invest in our associates with the same conviction we bring to our clients - through career growth, purpose-driven work, whole-person wellness, and rewards that recognize your contributions. Here, you'll find the opportunity, global scale and support to unlock your potential and build a career that lasts. \"I can suc…",
+      "experience_years_min": 10,
       "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "senior-principal-ai-engineer-model-optimization-inference-mymoose-b47k46sk",
-      "title": "Senior Principal AI Engineer - Model Optimization & Inference",
-      "company": "mymoose",
-      "location": "US - CA - San Francisco",
-      "work_mode": "not specified",
-      "posted_at": "2026-11-23T00:00:00Z",
-      "url": "",
-      "source": "workday",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Agentic AI",
-      "score": 58,
-      "why": [
-        "Role match: ai engineer",
-        "Core match: llm, agentic ai",
-        "Stack match: python, pytorch, aws, fine-tuning, lora",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "agentic-ai",
-        "ai",
-        "aws",
-        "cloud",
-        "cuda",
-        "cybersecurity",
-        "deepspeed",
-        "distributed-systems",
-        "distributed-training",
-        "fine-tuning",
-        "gpu",
-        "llm",
-        "machine-learning",
-        "python",
-        "pytorch",
-        "quantization",
-        "risk-assessment",
-        "sglang",
-        "tensorrt",
-        "triton"
-      ],
-      "description": "Our Engineering organisation is scaling its AI Engineering capabilities under new leadership, creating an opportunity to shape the next generation of AI at Rapid7. We’re looking for Senior Principal AI Engineers to define and influence the technical direction of our LLM and agentic AI systems across the organisation. You’ll tackle our most complex technical challenges, establish architectural principles and engineering standards, and drive greenfield innovation that delivers meaningful impact for our global customers. Through technical leadership and mentoring, you’ll shape strategic product and platform investments and influence how we build…",
-      "experience_years_min": 3,
-      "salary": null,
-      "is_new": false
+      "is_new": true
     },
     {
       "id": "ai-engineer-lead-amroute-llc-m2ad2ibf",
@@ -3232,6 +3141,102 @@
       "is_new": false
     },
     {
+      "id": "senior-software-engineer-agentic-ai-platforms-damco-solutions-zvhmvovs",
+      "title": "Senior Software Engineer – Agentic AI Platforms",
+      "company": "Damco Solutions",
+      "location": "San Francisco, CA",
+      "work_mode": "not specified",
+      "posted_at": "2026-12-07T02:05:52Z",
+      "url": "",
+      "source": "linkedin",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "Agentic AI",
+      "score": 54,
+      "why": [
+        "Role match: agentic",
+        "Core match: llm, agentic ai",
+        "Stack match: python, aws, multimodal, distributed systems",
+        "Target relocation market: TX, CA, or WA"
+      ],
+      "skills": [
+        "agentic-ai",
+        "ai",
+        "api",
+        "aws",
+        "claude-code",
+        "cloud",
+        "conversational-ai",
+        "cursor",
+        "distributed-systems",
+        "fintech",
+        "gcp",
+        "go-to-market",
+        "llm",
+        "nextjs",
+        "nodejs",
+        "observability",
+        "postgresql",
+        "python",
+        "react",
+        "saas"
+      ],
+      "description": "Founding / Senior Software Engineer – Agentic AI Platforms Location: San Francisco, CA (On-site, 5 days per week) Employment Type: Full-Time About the Role We are seeking a highly entrepreneurial Founding / Senior Software Engineer to help build and scale next-generation AI products at the intersection of agentic AI, marketplaces, voice technology, and enterprise applications. Working directly with founders, executives, customers, and product leaders, you will own critical production systems from conception through deployment while helping shape both the technical architecture and product direction. This role is ideal for engineers who thrive…",
+      "experience_years_min": 3,
+      "salary": null,
+      "is_new": true
+    },
+    {
+      "id": "sr-director-ai-ml-engineering-applied-ai-remote-unitedhealth-group-cy6plsxt",
+      "title": "Sr. Director - AI/ML Engineering- Applied AI - Remote",
+      "company": "UnitedHealth Group",
+      "location": "Eden Prairie, Minnesota, USA",
+      "work_mode": "remote",
+      "posted_at": "2026-12-06T16:08:56Z",
+      "url": "",
+      "source": "dice",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "GenAI / LLM",
+      "score": 54,
+      "why": [
+        "Role match: applied ai",
+        "Core match: generative ai, llm",
+        "Stack match: python, azure, aws, nlp",
+        "Remote US/North America — verify eligibility"
+      ],
+      "skills": [
+        "ai",
+        "analytics",
+        "aws",
+        "azure",
+        "cloud",
+        "cybersecurity",
+        "data-analytics",
+        "deep-learning",
+        "fintech",
+        "gcp",
+        "generative-ai",
+        "llm",
+        "machine-learning",
+        "nlp",
+        "python",
+        "saas"
+      ],
+      "description": "Optum Tech is a global leader in health care innovation. Our teams develop cutting-edge solutions that help people live healthier lives and help make the health system work better for everyone. From advanced data analytics and AI to cybersecurity, we use innovative approaches to solve some of health care's most complex challenges. Your contributions here have the potential to change lives. Ready to build the next breakthrough? Join us in making healthcare work better for everyone through people-led, responsible AI while *Caring. Connecting. Growing together.* Optum AI is UnitedHealth Group's enterprise AI team. We are AI/ML scientists and eng…",
+      "experience_years_min": 15,
+      "salary": null,
+      "is_new": true
+    },
+    {
       "id": "sr-director-ai-ml-engineering-applied-ai-remote-applied-ai-w5ni6kp3",
       "title": "Sr. Director - AI/ML Engineering- Applied AI - Remote",
       "company": "Applied AI",
@@ -3490,45 +3495,6 @@
       "is_new": false
     },
     {
-      "id": "distinguished-engineer-marketplace-roblox-33jzxa5a",
-      "title": "Senior Machine Learning Engineer - Economy ML",
-      "company": "Roblox",
-      "location": "San Mateo, CA, United States",
-      "work_mode": "not specified",
-      "posted_at": "2026-12-01T07:45:29Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "RAG & Retrieval",
-      "score": 52,
-      "why": [
-        "Role match: machine learning",
-        "Core match: llm, embeddings",
-        "Stack match: python, pytorch, multimodal",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "backbone",
-        "data-science",
-        "distributed-training",
-        "embeddings",
-        "gpu",
-        "llm",
-        "machine-learning",
-        "python",
-        "pytorch"
-      ],
-      "description": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. ** We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human …",
-      "experience_years_min": 3,
-      "salary": null,
-      "is_new": false
-    },
-    {
       "id": "senior-ai-ml-engineer-2406079-optum-3hnnx4sd",
       "title": "Senior AI/ML Engineer - 2406079",
       "company": "Optum",
@@ -3658,38 +3624,48 @@
       "is_new": false
     },
     {
-      "id": "senior-ai-systems-engineer-rag-jobot-vyn33ykz",
-      "title": "Senior AI Systems Engineer (RAG)",
-      "company": "Jobot",
-      "location": "US",
+      "id": "sr-gtm-ai-engineer-crowdstrike-gp5lbl6l",
+      "title": "Sr. GTM AI Engineer",
+      "company": "CrowdStrike",
+      "location": "Location not listed",
       "work_mode": "remote",
-      "posted_at": "2026-11-22T17:02:15Z",
+      "posted_at": "2026-12-06T11:31:41Z",
       "url": "",
-      "source": "dice",
+      "source": "jobgether",
       "countries": [
         "us"
       ],
       "regions": [
         "north_america"
       ],
-      "family": "RAG & Retrieval",
-      "score": 51,
+      "family": "GenAI / LLM",
+      "score": 50,
       "why": [
-        "Role match: rag",
-        "Core match: llm, rag, vector search",
+        "Role match: ai engineer",
+        "Core match: genai, llm",
+        "Stack match: python, distributed systems",
         "Remote US/North America — verify eligibility"
       ],
       "skills": [
+        "agentic-ai",
         "ai",
-        "assembly",
+        "ai-enablement",
+        "automation",
+        "crowdstrike",
+        "cybersecurity",
+        "distributed-systems",
+        "generative-ai",
+        "go-to-market",
         "llm",
-        "semantic-search",
-        "vector-search"
+        "machine-learning",
+        "python",
+        "salesforce",
+        "snowflake"
       ],
-      "description": "*Fully remote, well-funded AI startup. Excellent benefits, stable future, room for growth!* This Jobot Job is hosted by: Grant Greenhalgh Are you a fit? Easy Apply now by clicking the \"Apply Now\" button and sending us your resume. Salary: $170,000 - $200,000 per year *A bit about us:* We're an early-stage AI startup on a mission to redefine how users interact with intelligent systems. We're building something brand new and we're looking for talent to help us scale our platform services. *Why join us?* * Fully Remote * Well-funded * Senior team of proven engineers * Autonomy and upward mobility * Competitive compensation * Lucrative Equity * G…",
-      "experience_years_min": null,
+      "description": "This is a fully remote job, the offer is available from: United States As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to …",
+      "experience_years_min": 1,
       "salary": null,
-      "is_new": false
+      "is_new": true
     },
     {
       "id": "senior-machine-learning-engineer-multiple-positions-tiktok-e42a5cfi",
@@ -3827,7 +3803,7 @@
       "description": "Optum Tech is a global leader in health care innovation. Our teams develop cutting-edge solutions that help people live healthier lives and help make the health system work better for everyone. From advanced data analytics and AI to cybersecurity, we use innovative approaches to solve some of health care's most complex challenges. Your contributions here have the potential to change lives. Ready to build the next breakthrough? Join us to start *Caring. Connecting. Growing together.* Optum AI is UnitedHealth Group's enterprise AI team. We are AI/ML scientists and engineers with deep expertise in AI/ML engineering for health care. We develop AI…",
       "experience_years_min": 2,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "principal-ai-engineer-maintainx-hc42ck7g",
@@ -3861,7 +3837,6 @@
         "cloud",
         "distributed-systems",
         "gcp",
-        "incident-response",
         "infrastructure-as-code",
         "llm",
         "observability",
@@ -3872,7 +3847,7 @@
       "description": "*MaintainX is a leading mobile-first work execution platform* for industrial and frontline teams. *More than 15,000 customers* , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. *In August 2026 MaintainX became part of Autodesk, joining* *Autodesk Operations Solutions* *, the organization unifying Autodesk's operations platform alongside Tandem, FlexSim and Fusion Operations.* Autodesk's strategy is to converge design, make and operate into one continuous lifecycle: design an asset, build it, r…",
       "experience_years_min": 5,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "lead-ai-ml-applied-scientist-remote-applied-ai-sd5xpt5f",
@@ -4013,56 +3988,6 @@
       ],
       "description": "*Only one round, but an F2F interview is required.* *Role: Machine Learning Engineer* *Hybrid in Plano, TX (Locals only - F2F Interview only 1 round)* *12 Month Contract* *Overall 8-10years , Must have- heavy databricks, Azure and medallion architecture experience!* *Top Skills - Must Haves* Python Machine learning Predictive modelling Predictive analytics *Top Skills' Details* Leadership & Technical Expertise: 8–10 years of hands‑on ML engineering and data engineering experience, including building and hydrating curated data models and leading technical teams. Proven ability to design ML‑ready data architectures and establish engineering sta…",
       "experience_years_min": 8,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "machine-learning-engineer-onsite-interview-tech-rakers-5e4w2tr4",
-      "title": "Machine Learning Engineer (Onsite Interview)",
-      "company": "Tech Rakers",
-      "location": "Plano, Texas, USA",
-      "work_mode": "onsite",
-      "posted_at": "2026-12-01T22:28:26Z",
-      "url": "",
-      "source": "dice",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "AI / ML Platform",
-      "score": 49,
-      "why": [
-        "Role match: machine learning",
-        "Core match: generative ai",
-        "Stack match: python, databricks, mlflow, azure",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "ai",
-        "analytics",
-        "automation",
-        "azure",
-        "data-engineering",
-        "data-governance",
-        "data-ingestion",
-        "data-pipelines",
-        "data-quality",
-        "data-science",
-        "databricks",
-        "delta-lake",
-        "elt",
-        "etl",
-        "feature-engineering",
-        "generative-ai",
-        "gis",
-        "llm",
-        "machine-learning",
-        "medallion-architecture"
-      ],
-      "description": "*Top Skills - Must Haves* • Python • Machine learning • Predictive modelling • Predictive analytics *Top Skills' Details* *Leadership & Technical Expertise:* 5–7 years of hands-on ML engineering and data engineering experience, including building and hydrating curated data models and leading technical teams. Proven ability to design ML ready data architectures and establish engineering standards, coding practices, and scalable workflows. Deep understanding of Medallion Architecture, including how to ingest raw source data into Bronze, refine and validate it in Silver, and deliver clean, conformed, analytics and ML ready Gold Layer datasets. A…",
-      "experience_years_min": 5,
       "salary": null,
       "is_new": false
     },
@@ -4309,6 +4234,7 @@
         "gcp",
         "java",
         "keras",
+        "leadership-development",
         "llm",
         "machine-learning",
         "python",
@@ -4585,6 +4511,49 @@
       "is_new": false
     },
     {
+      "id": "senior-staff-product-engineer-applied-ai-true-talent-solutions-partners-7g3jbvaf",
+      "title": "Senior/Staff Product Engineer, Applied AI",
+      "company": "True Talent Solutions Partners",
+      "location": "San Francisco",
+      "work_mode": "onsite",
+      "posted_at": "2026-12-06T05:51:17Z",
+      "url": "",
+      "source": "ashby",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "Agentic AI",
+      "score": 45,
+      "why": [
+        "Role match: applied ai",
+        "Core match: agentic ai",
+        "Stack match: python, distributed systems",
+        "Target relocation market: TX, CA, or WA"
+      ],
+      "skills": [
+        "agentic-ai",
+        "ai",
+        "api",
+        "data-modeling",
+        "distributed-systems",
+        "kafka",
+        "machine-learning",
+        "nodejs",
+        "postgresql",
+        "python",
+        "rabbitmq",
+        "recommendation-systems",
+        "typescript"
+      ],
+      "description": "About the Role -------------- Join the applied AI and agent engineering teams at a Series A/B workforce technology company serving staffing and industrial operations. You will bring AI agents into production across the product while shaping the backend platform and agent systems that support worker sourcing, vetting, matching, and placement. What You'll Do -------------- * Apply AI agents across the product to automate staffing workflows and help define how the engineering team builds with AI-assisted tools. * Architect core systems, including real-time matching and autonomous vetting pipelines powered by machine learning and agents. * Build …",
+      "experience_years_min": 5,
+      "salary": null,
+      "is_new": true
+    },
+    {
       "id": "sr-machine-learning-systems-engineer-jobgether-kqdqeezd",
       "title": "Sr. Machine Learning Systems Engineer",
       "company": "Jobgether",
@@ -4758,55 +4727,6 @@
       "is_new": false
     },
     {
-      "id": "staff-machine-learning-engineer-prizepicks-qkiq554z",
-      "title": "Staff Machine Learning Engineer",
-      "company": "PrizePicks",
-      "location": "Atlanta, GA preferred, Remote",
-      "work_mode": "remote",
-      "posted_at": "2026-12-01T13:31:36Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "AI / ML Platform",
-      "score": 44,
-      "why": [
-        "Role match: machine learning",
-        "Stack match: python, databricks, mlflow, aws",
-        "Remote US/North America — verify eligibility"
-      ],
-      "skills": [
-        "ai",
-        "aws",
-        "bigquery",
-        "ci-cd",
-        "cloud",
-        "cloud-native",
-        "cpp",
-        "data-pipelines",
-        "data-science",
-        "databricks",
-        "feature-engineering",
-        "flink",
-        "gcp",
-        "gke",
-        "kafka",
-        "kubeflow",
-        "machine-learning",
-        "mlflow",
-        "mlops",
-        "model-deployment"
-      ],
-      "description": "At PrizePicks, we are the fastest-growing sports company in North America, as recognized by Inc. 5000. As the leading platform for Daily Fantasy Sports, we cover a diverse range of sports leagues, including the NFL, NBA, and Esports titles like League of Legends and Counter-Strike. Our team of over 550 employees thrives in an inclusive culture that values individuals from diverse backgrounds, regardless of their level of sports fandom. Ready to reimagine the DFS industry together? As a Staff Machine Learning Engineer, you will lead the technical charge to scale and productionize our core machine learning capabilities. Your work will directly …",
-      "experience_years_min": 3,
-      "salary": null,
-      "is_new": false
-    },
-    {
       "id": "principal-machine-learning-engineer-ads-quality-pinterest-s5xkvuj6",
       "title": "Principal Machine Learning Engineer (Ads Quality)",
       "company": "Pinterest",
@@ -4842,7 +4762,7 @@
       "description": "* We are seeking a Principal Machine Learning Engineer to provide technical leadership across Ads Quality’s machine-learning portfolio * You will shape high-impact technical strategy and advance systems spanning engagement, conversion, ROAS optimization, ranking, representation learning, and ML-powered experimentation * Working across teams and disciplines, you will help turn the most important modeling opportunities into durable improvements for Pinners, advertisers, and the business * Define and drive a long-term technical vision for Ads Quality machine learning, connecting model innovation to Pinner value, advertiser performance, revenue, …",
       "experience_years_min": 5,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "staff-ai-engineer-new-ventures-socure-dbhjvntu",
@@ -4998,6 +4918,102 @@
       ],
       "description": "About the Role -------------- Join a Series A/B industrial staffing and AI company to build product systems that apply AI agents across a workforce marketplace. Depending on your focus, you will integrate agents into core product workflows or build the agent platform, evaluation systems, and model strategy those workflows rely on. What You'll Do -------------- * Design how AI agents support sourcing, worker vetting, matching, and placement across the staffing pipeline. * Architect and lead core backend systems, including real-time matching and autonomous vetting workflows. * Build and maintain production agent harnesses, orchestration, evalua…",
       "experience_years_min": null,
+      "salary": null,
+      "is_new": false
+    },
+    {
+      "id": "staff-machine-learning-infrastructure-engineer-atoms-careers-page-dbotgsxx",
+      "title": "Staff Machine Learning Infrastructure Engineer",
+      "company": "ATOMS Careers page",
+      "location": "San Francisco, CA",
+      "work_mode": "not specified",
+      "posted_at": "2026-12-06T18:25:07Z",
+      "url": "",
+      "source": "greenhouse",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "AI / ML Platform",
+      "score": 42,
+      "why": [
+        "Role match: machine learning",
+        "Stack match: python, mlflow, kubernetes",
+        "Target relocation market: TX, CA, or WA"
+      ],
+      "skills": [
+        "ai",
+        "automation",
+        "ci-cd",
+        "cloud",
+        "data-engineering",
+        "data-ingestion",
+        "data-pipelines",
+        "distributed-computing",
+        "gpu",
+        "integration-testing",
+        "java",
+        "kubernetes",
+        "machine-learning",
+        "mlflow",
+        "mlops",
+        "neural-networks",
+        "observability",
+        "python",
+        "rust"
+      ],
+      "description": "*Who we are* Atoms is building the machines that power the next era of progress. Over the last decade, software has transformed the digital world. But the physical world, where food is made, minerals are mined, goods are moved, and industries are run, remains far less intelligent, far less efficient, and far more constrained. We’re changing that. Atoms builds Physical AI— real-world robots for the industries that move civilization forward, starting with food, mining, and transport. Our systems are designed to understand, predict, and control the real world with precision, turning complex physical operations into something more reliable, more …",
+      "experience_years_min": 8,
+      "salary": null,
+      "is_new": false
+    },
+    {
+      "id": "staff-machine-learning-infrastructure-engineer-atoms-n7affyoh",
+      "title": "Staff Machine Learning Infrastructure Engineer",
+      "company": "atoms",
+      "location": "San Francisco, CA",
+      "work_mode": "not specified",
+      "posted_at": "2026-12-06T18:25:07Z",
+      "url": "",
+      "source": "greenhouse",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "AI / ML Platform",
+      "score": 42,
+      "why": [
+        "Role match: machine learning",
+        "Stack match: python, mlflow, kubernetes",
+        "Target relocation market: TX, CA, or WA"
+      ],
+      "skills": [
+        "ai",
+        "automation",
+        "ci-cd",
+        "cloud",
+        "data-engineering",
+        "data-ingestion",
+        "data-pipelines",
+        "distributed-computing",
+        "gpu",
+        "integration-testing",
+        "java",
+        "kubernetes",
+        "machine-learning",
+        "mlflow",
+        "mlops",
+        "neural-networks",
+        "observability",
+        "python",
+        "rust"
+      ],
+      "description": "*Who we are* Atoms is building the machines that power the next era of progress. Over the last decade, software has transformed the digital world. But the physical world, where food is made, minerals are mined, goods are moved, and industries are run, remains far less intelligent, far less efficient, and far more constrained. We’re changing that. Atoms builds Physical AI— real-world robots for the industries that move civilization forward, starting with food, mining, and transport. Our systems are designed to understand, predict, and control the real world with precision, turning complex physical operations into something more reliable, more …",
+      "experience_years_min": 8,
       "salary": null,
       "is_new": false
     },
@@ -5172,100 +5188,140 @@
       "is_new": false
     },
     {
-      "id": "staff-machine-learning-infrastructure-engineer-atoms-careers-page-dbotgsxx",
-      "title": "Staff Machine Learning Infrastructure Engineer",
-      "company": "ATOMS Careers page",
-      "location": "San Francisco, CA",
-      "work_mode": "not specified",
-      "posted_at": "2026-12-02T21:28:32Z",
+      "id": "lead-software-engineer-agentic-industrial-emissions-platform-react-copperleaf-glr5mncu",
+      "title": "Lead Software Engineer - Agentic Industrial Emissions Platform (React)",
+      "company": "Copperleaf",
+      "location": "Location not listed",
+      "work_mode": "remote",
+      "posted_at": "2026-12-03T05:32:41Z",
       "url": "",
-      "source": "greenhouse",
+      "source": "jobgether",
       "countries": [
-        "us"
+        "ad",
+        "ae",
+        "al",
+        "ao",
+        "at",
+        "az",
+        "ba",
+        "be",
+        "bg",
+        "bh",
+        "by",
+        "ch",
+        "ci",
+        "cm",
+        "cy",
+        "cz",
+        "de",
+        "dk",
+        "dz",
+        "ee",
+        "eg",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "gb",
+        "ge",
+        "gh",
+        "gr",
+        "hr",
+        "hu",
+        "ie",
+        "il",
+        "iq",
+        "ir",
+        "is",
+        "it",
+        "jo",
+        "ke",
+        "kw",
+        "lb",
+        "li",
+        "lt",
+        "lu",
+        "lv",
+        "ly",
+        "ma",
+        "mc",
+        "md",
+        "me",
+        "mk",
+        "mt",
+        "mu",
+        "mz",
+        "ng",
+        "nl",
+        "no",
+        "om",
+        "pl",
+        "ps",
+        "pt",
+        "qa",
+        "re",
+        "ro",
+        "rs",
+        "rw",
+        "sa",
+        "se",
+        "si",
+        "sk",
+        "sm",
+        "sn",
+        "tn",
+        "tr",
+        "tz",
+        "ua",
+        "ug",
+        "us",
+        "xk",
+        "ye",
+        "za",
+        "zm",
+        "zw"
       ],
       "regions": [
-        "north_america"
+        "africa",
+        "cis",
+        "eu",
+        "mena",
+        "north_america",
+        "uk"
       ],
-      "family": "AI / ML Platform",
+      "family": "Agentic AI",
       "score": 42,
       "why": [
-        "Role match: machine learning",
-        "Stack match: python, mlflow, kubernetes",
-        "Target relocation market: TX, CA, or WA"
+        "Role match: agentic",
+        "Stack match: azure, aws, distributed systems",
+        "Remote US/North America — verify eligibility"
       ],
       "skills": [
+        "accessibility",
         "ai",
+        "ai-enablement",
+        "api",
         "automation",
+        "aws",
+        "azure",
+        "backbone",
         "ci-cd",
         "cloud",
-        "data-engineering",
-        "data-ingestion",
-        "data-pipelines",
-        "distributed-computing",
-        "gpu",
-        "integration-testing",
-        "java",
-        "kubernetes",
-        "machine-learning",
-        "mlflow",
-        "mlops",
-        "neural-networks",
+        "cloud-native",
+        "devops",
+        "distributed-systems",
+        "event-driven-architecture",
+        "gcp",
+        "go",
+        "incident-response",
+        "microservices",
         "observability",
-        "python",
-        "rust"
+        "react"
       ],
-      "description": "*Who we are* Atoms is building the machines that power the next era of progress. Over the last decade, software has transformed the digital world. But the physical world, where food is made, minerals are mined, goods are moved, and industries are run, remains far less intelligent, far less efficient, and far more constrained. We’re changing that. Atoms builds Physical AI— real-world robots for the industries that move civilization forward, starting with food, mining, and transport. Our systems are designed to understand, predict, and control the real world with precision, turning complex physical operations into something more reliable, more …",
-      "experience_years_min": 8,
+      "description": "This a Full Remote job, the offer is available from: Europe, European Union, EMEA, France Company Description ------------------- IFS is a billion-dollar revenue company with 7000+ employees on all continents. Our leading AI technology is the backbone of our award-winning enterprise software solutions, enabling our customers to be their best when it really matters–at the Moment of Service™. Our commitment to internal AI adoption has allowed us to stay at the forefront of technological advancements, ensuring our colleagues can unlock their creativity and productivity, and our solutions are always cutting-edge. At IFS, we’re flexible, we’re inn…",
+      "experience_years_min": null,
       "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "staff-machine-learning-infrastructure-engineer-atoms-n7affyoh",
-      "title": "Staff Machine Learning Infrastructure Engineer",
-      "company": "atoms",
-      "location": "San Francisco, CA",
-      "work_mode": "not specified",
-      "posted_at": "2026-12-02T21:28:29Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "AI / ML Platform",
-      "score": 42,
-      "why": [
-        "Role match: machine learning",
-        "Stack match: python, mlflow, kubernetes",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "ai",
-        "automation",
-        "ci-cd",
-        "cloud",
-        "data-engineering",
-        "data-ingestion",
-        "data-pipelines",
-        "distributed-computing",
-        "gpu",
-        "integration-testing",
-        "java",
-        "kubernetes",
-        "machine-learning",
-        "mlflow",
-        "mlops",
-        "neural-networks",
-        "observability",
-        "python",
-        "rust"
-      ],
-      "description": "*Who we are* Atoms is building the machines that power the next era of progress. Over the last decade, software has transformed the digital world. But the physical world, where food is made, minerals are mined, goods are moved, and industries are run, remains far less intelligent, far less efficient, and far more constrained. We’re changing that. Atoms builds Physical AI— real-world robots for the industries that move civilization forward, starting with food, mining, and transport. Our systems are designed to understand, predict, and control the real world with precision, turning complex physical operations into something more reliable, more …",
-      "experience_years_min": 8,
-      "salary": null,
-      "is_new": false
+      "is_new": true
     },
     {
       "id": "senior-software-engineer-scalable-machine-learning-latitude-ai-3insvatk",
@@ -5436,142 +5492,6 @@
       ],
       "description": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: *play video games.* Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. *We're looking to hire a Staff Machine Learning Engineer on our Consumer Revenue ML team. This team applies Machine Learning across Discord's core revenue surfaces — Shop, Nitro, Server Subscriptions, and Gifting — building the ranking, targeting, and recommendation systems tha…",
       "experience_years_min": 8,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "lead-software-engineer-agentic-industrial-emissions-platform-react-copperleaf-d6ezgovr",
-      "title": "Lead Software Engineer - Agentic Industrial Emissions Platform (React)",
-      "company": "Copperleaf",
-      "location": "Location not listed",
-      "work_mode": "remote",
-      "posted_at": "2026-11-30T17:31:29Z",
-      "url": "",
-      "source": "jobgether",
-      "countries": [
-        "ad",
-        "ae",
-        "al",
-        "ao",
-        "at",
-        "az",
-        "ba",
-        "be",
-        "bg",
-        "bh",
-        "by",
-        "ch",
-        "ci",
-        "cm",
-        "cy",
-        "cz",
-        "de",
-        "dk",
-        "dz",
-        "ee",
-        "eg",
-        "es",
-        "et",
-        "fi",
-        "fr",
-        "gb",
-        "ge",
-        "gh",
-        "gr",
-        "hr",
-        "hu",
-        "ie",
-        "il",
-        "iq",
-        "ir",
-        "is",
-        "it",
-        "jo",
-        "ke",
-        "kw",
-        "lb",
-        "li",
-        "lt",
-        "lu",
-        "lv",
-        "ly",
-        "ma",
-        "mc",
-        "md",
-        "me",
-        "mk",
-        "mt",
-        "mu",
-        "mz",
-        "ng",
-        "nl",
-        "no",
-        "om",
-        "pl",
-        "ps",
-        "pt",
-        "qa",
-        "re",
-        "ro",
-        "rs",
-        "rw",
-        "sa",
-        "se",
-        "si",
-        "sk",
-        "sm",
-        "sn",
-        "tn",
-        "tr",
-        "tz",
-        "ua",
-        "ug",
-        "us",
-        "xk",
-        "ye",
-        "za",
-        "zm",
-        "zw"
-      ],
-      "regions": [
-        "africa",
-        "cis",
-        "eu",
-        "mena",
-        "north_america",
-        "uk"
-      ],
-      "family": "Agentic AI",
-      "score": 42,
-      "why": [
-        "Role match: agentic",
-        "Stack match: azure, aws, distributed systems",
-        "Remote US/North America — verify eligibility"
-      ],
-      "skills": [
-        "accessibility",
-        "ai",
-        "ai-enablement",
-        "api",
-        "automation",
-        "aws",
-        "azure",
-        "backbone",
-        "ci-cd",
-        "cloud",
-        "cloud-native",
-        "devops",
-        "distributed-systems",
-        "event-driven-architecture",
-        "gcp",
-        "go",
-        "incident-response",
-        "microservices",
-        "observability",
-        "react"
-      ],
-      "description": "This a Full Remote job, the offer is available from: Europe, European Union, EMEA, United Kingdom, France Company Description ------------------- IFS is a billion-dollar revenue company with 7000+ employees on all continents. Our leading AI technology is the backbone of our award-winning enterprise software solutions, enabling our customers to be their best when it really matters–at the Moment of Service™. Our commitment to internal AI adoption has allowed us to stay at the forefront of technological advancements, ensuring our colleagues can unlock their creativity and productivity, and our solutions are always cutting-edge. At IFS, we’re fle…",
-      "experience_years_min": null,
       "salary": null,
       "is_new": false
     },
@@ -5837,49 +5757,6 @@
       "is_new": false
     },
     {
-      "id": "staff-machine-learning-engineer-risk-gusto-iwyu75d7",
-      "title": "Staff Machine Learning Engineer - Risk",
-      "company": "Gusto",
-      "location": "San Francisco, CA - Hybrid",
-      "work_mode": "hybrid",
-      "posted_at": "2026-12-01T15:27:06Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Machine Learning",
-      "score": 40,
-      "why": [
-        "Role match: machine learning",
-        "Stack match: python, nlp",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "ai",
-        "anomaly-detection",
-        "candidate-experience",
-        "data-science",
-        "fintech",
-        "llm",
-        "machine-learning",
-        "neural-networks",
-        "nlp",
-        "predictive-modeling",
-        "prototyping",
-        "python",
-        "random-forest",
-        "xgboost"
-      ],
-      "description": "*About Gusto* At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve. All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our Total Rewards philosophy. AI is a funda…",
-      "experience_years_min": 5,
-      "salary": null,
-      "is_new": false
-    },
-    {
       "id": "staff-machine-learning-engineer-new-ventures-socure-65zykr6e",
       "title": "Staff Machine Learning Engineer (New Ventures)",
       "company": "Socure",
@@ -5914,6 +5791,44 @@
       "experience_years_min": 5,
       "salary": null,
       "is_new": false
+    },
+    {
+      "id": "staff-machine-learning-engineer-clubhouse-pqzhftd6",
+      "title": "💻 Staff Machine Learning Engineer",
+      "company": "Clubhouse",
+      "location": "Remote (US)",
+      "work_mode": "remote",
+      "posted_at": "2026-12-04T20:15:48Z",
+      "url": "",
+      "source": "ashby",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "Machine Learning",
+      "score": 38,
+      "why": [
+        "Role match: machine learning",
+        "Stack match: python",
+        "Remote US/North America — verify eligibility"
+      ],
+      "skills": [
+        "ab-testing",
+        "ai",
+        "bigquery",
+        "cloud",
+        "lightgbm",
+        "machine-learning",
+        "python",
+        "sql",
+        "xgboost"
+      ],
+      "description": "********** *About us* ********** Alpha is a product studio focused on the intersection of AI and consumer social — well-funded by *a16z* and many of the world's top investors. ** Our mission is to give everyone a life filled with rich and meaningful friendships. Our flagship product, Clubhouse, pioneered social audio and has created meaningful connections in 200+ countries. We believe voice is the most human form of connection, and AI is about to make it even more extraordinary — we’re well-positioned to lead the next frontier. We have a lean, high-impact, *high-ownership* team. ** We’re 100% remote, founder-led, and product-driven, with a hu…",
+      "experience_years_min": 6,
+      "salary": null,
+      "is_new": true
     },
     {
       "id": "senior-machine-learning-engineer-pulsepoint-q24llwp7",
@@ -5957,6 +5872,70 @@
       "experience_years_min": 3,
       "salary": null,
       "is_new": false
+    },
+    {
+      "id": "senior-software-engineer-agentic-test-systems-waymo-27otqb7z",
+      "title": "Senior Software Engineer, Agentic Test Systems",
+      "company": "waymo",
+      "location": "Mountain View, CA, USA",
+      "work_mode": "hybrid",
+      "posted_at": "2026-11-30T14:38:17Z",
+      "url": "",
+      "source": "greenhouse",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "Agentic AI",
+      "score": 38,
+      "why": [
+        "Role match: agentic",
+        "Stack match: python",
+        "Target relocation market: TX, CA, or WA"
+      ],
+      "skills": [
+        "agentic-ai",
+        "ai",
+        "automation",
+        "cpp",
+        "firmware",
+        "python",
+        "test-automation",
+        "ux-design"
+      ],
+      "description": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens…",
+      "experience_years_min": 5,
+      "salary": null,
+      "is_new": false
+    },
+    {
+      "id": "principal-software-engineer-ai-platform-irvine-ca-nextdeavor-gjxkiewp",
+      "title": "Principal Software Engineer – AI Platform - Irvine, CA",
+      "company": "NextDeavor",
+      "location": "Irvine, CA",
+      "work_mode": "not specified",
+      "posted_at": "2026-12-05T06:44:19Z",
+      "url": "",
+      "source": "careerjet",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "AI / ML Platform",
+      "score": 36,
+      "why": [
+        "Role match: ai platform",
+        "Target relocation market: TX, CA, or WA"
+      ],
+      "skills": [],
+      "description": "Principal Software *Engineer* – AI Platform Full-time Remote Exclusive confidential search — details shared... with qualified applicants. Become a Key Player as a Principal Software *Engineer* – AI Platform You will lead the design",
+      "experience_years_min": null,
+      "salary": null,
+      "is_new": true
     },
     {
       "id": "servicenow-solution-consultant-ai-engineer-senior-associate-pricewaterhousecoopers-llp-42w26iix",
@@ -6051,78 +6030,6 @@
       ],
       "description": "On the Planning team at Zoox, you’ll be dedicated to improving the driving behaviors of the robot on public roads. The Planner's job is to figure out where the robot is going and how to get there safely in situations as complex as those found in Downtown San Francisco or on the Las Vegas Strip. This is a cutting-edge problem, which requires teamwork and collaboration across a broad set of experts spanning Planner, ML, Perception, Prediction, Operations, and more. Together, you will create the next generation of algorithmic improvements to expand our robot’s ability to drive in some of the most complex situations found on public roads. Safety …",
       "experience_years_min": 3,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "senior-machine-learning-engineer-ads-roblox-eact2vee",
-      "title": "Senior Machine Learning Engineer, Ads",
-      "company": "Roblox",
-      "location": "San Mateo, CA, United States",
-      "work_mode": "not specified",
-      "posted_at": "2026-12-01T07:46:02Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Machine Learning",
-      "score": 36,
-      "why": [
-        "Role match: machine learning",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "deep-learning",
-        "machine-learning"
-      ],
-      "description": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. ** We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human …",
-      "experience_years_min": 5,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "senior-software-engineer-enterprise-ai-platform-openart-4t6uxdj5",
-      "title": "Senior/Staff Software Engineer, Enterprise AI Platform",
-      "company": "OpenArt AI",
-      "location": "San Carlos, California, USA",
-      "work_mode": "hybrid",
-      "posted_at": "2026-11-30T22:49:09Z",
-      "url": "",
-      "source": "ashby",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "AI / ML Platform",
-      "score": 36,
-      "why": [
-        "Role match: ai platform",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "ai",
-        "api",
-        "claude-code",
-        "cloud",
-        "data-modeling",
-        "gdpr",
-        "nextjs",
-        "observability",
-        "rbac",
-        "react",
-        "saml",
-        "soc-2",
-        "sso",
-        "stripe"
-      ],
-      "description": "****************************************************** Senior/Staff Software Engineer, Enterprise AI Platform ****************************************************** ***************** *🎨 About OpenArt* ***************** OpenArt is an AI storytelling and visual creation platform used by millions of creators worldwide. We're building the next generation of creative tools powered by cutting-edge AI — enabling anyone to create videos, visuals, characters, and stories with unprecedented speed and imagination. We believe the future of creativity is AI-native, and we're shaping that future. ******************** *🚀 Why Join OpenArt* ******************…",
-      "experience_years_min": 5,
       "salary": null,
       "is_new": false
     }
