@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T10:45:22+00:00",
+  "generated_at": "2026-12-15T16:49:20+00:00",
   "source": "freehire.me public API",
-  "count": 131,
+  "count": 121,
   "new_count": 12,
   "warnings": [],
   "jobs": [
@@ -302,56 +302,6 @@
       ],
       "description": "Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, and data they need to feel their best. Here, you will find a culture guided by diversity and inclusion, talented peers, comprehensive benefits, and career development opportunities. Come make an impact on the communities we serve as you help us advance health equity on a global scale. Join us to start *Caring. Connecting. Growing together.* This role supports the UnitedHealthcare Training GCO's Learning …",
       "experience_years_min": 3,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "sr-machine-learning-engineer-6sense-mquw6w7s",
-      "title": "Sr. Machine Learning Engineer",
-      "company": "6sense",
-      "location": "San Francisco, California, United States",
-      "work_mode": "not specified",
-      "posted_at": "2026-12-08T19:41:57Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Agentic AI",
-      "score": 80,
-      "why": [
-        "Role match: machine learning",
-        "Core match: genai, llm, rag, ai agent, multi-agent",
-        "Stack match: python, pytorch, tensorflow, databricks, aws",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "agentic-ai",
-        "ai",
-        "api",
-        "aws",
-        "aws-bedrock",
-        "cloud",
-        "databricks",
-        "embeddings",
-        "feature-engineering",
-        "generative-ai",
-        "go-to-market",
-        "langchain",
-        "langgraph",
-        "llm",
-        "machine-learning",
-        "mcp",
-        "mlops",
-        "model-evaluation",
-        "nlp",
-        "prompt-engineering"
-      ],
-      "description": "*Our Mission:* 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. *Our People:* People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Every 6sensor plays a part in deﬁning the future of our industry-leading technology. 6sense is a place where difference-makers roll up their sleeves, take risks, act with integrity, and measure success by the value we create for our customers. We want 6…",
-      "experience_years_min": 8,
       "salary": null,
       "is_new": false
     },
@@ -705,6 +655,56 @@
       "is_new": false
     },
     {
+      "id": "member-of-technical-staff-multimodal-applied-ai-alameda-payroll-inc-la2encev",
+      "title": "Member of Technical Staff, Multimodal - Applied AI",
+      "company": "Alameda Payroll, Inc.",
+      "location": "San Francisco, CA 94016",
+      "work_mode": "not specified",
+      "posted_at": "2026-12-15T06:00:00Z",
+      "url": "",
+      "source": "indeed",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "RAG & Retrieval",
+      "score": 77,
+      "why": [
+        "Role match: applied ai",
+        "Core match: llm, vector search, embeddings, model context protocol, mcp",
+        "Stack match: python, pytorch, kubernetes, azure, aws",
+        "Target relocation market: TX, CA, or WA"
+      ],
+      "skills": [
+        "accessibility",
+        "ai",
+        "airflow",
+        "api",
+        "api-design",
+        "aws",
+        "azure",
+        "cloud",
+        "data-engineering",
+        "data-pipelines",
+        "docker",
+        "embeddings",
+        "fine-tuning",
+        "gcp",
+        "gpu",
+        "java",
+        "kubernetes",
+        "llm",
+        "machine-learning",
+        "mcp"
+      ],
+      "description": "*Job Requirements * Applied AI at The Walt Disney Company builds or accelerates projects that give people more reasons to spend time in and come back to Disney’s direct-to-consumer apps every day. We are a team of researchers, engineers, and product builders bringing frontier AI into experiences that fans return to across Disney+, Hulu, ESPN, and more. We work closely with product, engineering, and creative teams across the company and move quickly from research to launch. Success for us means fans spend more time with Disney’s apps and keep coming back, and everything we ship meets Disney’s bar for quality, storytelling, and trust. Here are …",
+      "experience_years_min": 5,
+      "salary": null,
+      "is_new": true
+    },
+    {
       "id": "senior-ai-engineer-agentic-systems-felix-sj7pp6tj",
       "title": "Senior AI Engineer (Agentic Systems)",
       "company": "felix",
@@ -760,6 +760,56 @@
       "experience_years_min": 2,
       "salary": null,
       "is_new": false
+    },
+    {
+      "id": "senior-ai-ml-engineer-uhc-operations-and-experience-elwrngrb",
+      "title": "Senior AI/ML Engineer",
+      "company": "UHC Operations and Experience",
+      "location": "Minnetonka, Minnesota, United States",
+      "work_mode": "remote",
+      "posted_at": "2026-12-15T00:00:00Z",
+      "url": "",
+      "source": "radancy",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "Agentic AI",
+      "score": 74,
+      "why": [
+        "Role match: ml engineer",
+        "Core match: generative ai, llm, rag, retrieval augmented generation, agentic ai",
+        "Stack match: python, aws, nlp",
+        "Remote US/North America — verify eligibility"
+      ],
+      "skills": [
+        "agentic-ai",
+        "ai",
+        "analytics",
+        "autogen",
+        "automation",
+        "aws",
+        "ci-cd",
+        "cloud",
+        "cloud-native",
+        "crewai",
+        "cybersecurity",
+        "data-analytics",
+        "data-ingestion",
+        "data-science",
+        "ecs",
+        "eks",
+        "embeddings",
+        "feature-engineering",
+        "generative-ai",
+        "lambda"
+      ],
+      "description": "Optum Tech is a global leader in health care innovation. Our teams develop cutting-edge solutions that help people live healthier lives and help make the health system work better for everyone. From advanced data analytics and AI to cybersecurity, we use innovative approaches to solve some of health care's most complex challenges. Your contributions here have the potential to change lives. Ready to build the next breakthrough? Join us in making healthcare work better for everyone through people-led, responsible AI while *Caring. Connecting. Growing together.* In support of AI 10.0 Scaling and leveraging AI to apply processing rules directly f…",
+      "experience_years_min": 2,
+      "salary": null,
+      "is_new": true
     },
     {
       "id": "senior-principal-software-engineer-agentic-ai-development-it-dell-technologies-vz5fmpqu",
@@ -1010,6 +1060,56 @@
       "experience_years_min": 8,
       "salary": null,
       "is_new": false
+    },
+    {
+      "id": "senior-applied-ai-engineer-cogniify-ofryicgy",
+      "title": "Senior Applied AI Engineer",
+      "company": "Cogniify",
+      "location": "San Francisco, CA 94114",
+      "work_mode": "not specified",
+      "posted_at": "2026-12-14T06:00:00Z",
+      "url": "",
+      "source": "indeed",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "Agentic AI",
+      "score": 72,
+      "why": [
+        "Role match: ai engineer, applied ai",
+        "Core match: llm, rag, retrieval augmented generation, langgraph",
+        "Stack match: python, pytorch, fine-tuning, fastapi",
+        "Target relocation market: TX, CA, or WA"
+      ],
+      "skills": [
+        "agentic-ai",
+        "ai",
+        "airflow",
+        "crewai",
+        "data-science",
+        "faiss",
+        "fastapi",
+        "fine-tuning",
+        "generative-ai",
+        "huggingface",
+        "langgraph",
+        "llamaindex",
+        "llm",
+        "machine-learning",
+        "model-evaluation",
+        "pandas",
+        "pre-sales",
+        "prompt-engineering",
+        "pydantic",
+        "pytest"
+      ],
+      "description": "*The Role* Cogniify is hiring a Senior/Staff Applied AI Engineer to design and deliver Gen AI and machine learning solutions for enterprise customers. You will work directly with customers to understand their business and technical needs, then build the AI systems that solve them. This role suits someone who enjoys complex problems and likes to connect AI technology to real business value. You will work with customer leaders and stakeholders, our pre-sales Solutions team, our Product team and other Applied AI Engineers. Together you will build systems such as retrieval-augmented generation (RAG), fine-tuning pipelines, prompt engineering reci…",
+      "experience_years_min": 8,
+      "salary": null,
+      "is_new": true
     },
     {
       "id": "senior-ai-engineer-coforge-ziuljkyc",
@@ -1529,6 +1629,47 @@
       "is_new": false
     },
     {
+      "id": "senior-machine-learning-engineer-aaa-life-insurance-company-h72tp7qz",
+      "title": "Senior Machine Learning Engineer",
+      "company": "AAA Life Insurance Company",
+      "location": "Livonia, MI 48152",
+      "work_mode": "remote",
+      "posted_at": "2026-12-14T06:00:00Z",
+      "url": "",
+      "source": "indeed",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "Agentic AI",
+      "score": 63,
+      "why": [
+        "Role match: machine learning",
+        "Core match: generative ai, genai, rag, retrieval augmented generation, agentic ai",
+        "Stack match: nlp",
+        "Remote US/North America — verify eligibility"
+      ],
+      "skills": [
+        "agentic-ai",
+        "ai",
+        "automation",
+        "data-science",
+        "generative-ai",
+        "llm",
+        "machine-learning",
+        "mlops",
+        "nlp",
+        "rag",
+        "statistics"
+      ],
+      "description": "Overview: *Why AAA Life* AAA Life is a respected and trusted American brand that has been focusing on Life Insurance and Annuity Products since 1969. At AAA Life we have over 1.8 million policies where we take pride in earning the trust of our policyholders who understand our promise to be there for them – and their families – when we’re needed most. By joining the AAA Life team, you are joining a company that genuinely cares about helping each other, with a devotion to protect the lives of those around us. We embrace a diverse, equitable, inclusive culture where all associates can feel a sense of belonging and use their unique talents and pe…",
+      "experience_years_min": 5,
+      "salary": null,
+      "is_new": true
+    },
+    {
       "id": "applied-ai-engineer-inference-coreweave-6sahahq2",
       "title": "Senior Deployment Engineer - LLM Inference & Optimization",
       "company": "CoreWeave",
@@ -2000,14 +2141,14 @@
       "is_new": false
     },
     {
-      "id": "ai-engineer-lead-techridge-inc-yx3cep7n",
-      "title": "AI Engineer/Lead",
-      "company": "Techridge, Inc.",
-      "location": "Dallas, Texas, USA",
-      "work_mode": "onsite",
-      "posted_at": "2026-11-30T18:06:36Z",
+      "id": "senior-machine-learning-engineer-llm-s-knowtex-nt437emv",
+      "title": "Senior Machine Learning Engineer, LLM's",
+      "company": "Knowtex",
+      "location": "San Francisco",
+      "work_mode": "hybrid",
+      "posted_at": "2026-12-15T02:50:36Z",
       "url": "",
-      "source": "dice",
+      "source": "ashby",
       "countries": [
         "us"
       ],
@@ -2015,11 +2156,11 @@
         "north_america"
       ],
       "family": "Agentic AI",
-      "score": 62,
+      "score": 61,
       "why": [
-        "Role match: ai engineer",
-        "Core match: genai, llm, rag, agentic ai",
-        "Stack match: python, azure, aws",
+        "Role match: machine learning, llm",
+        "Core match: llm",
+        "Stack match: python, pytorch, aws, model serving, fine-tuning",
         "Target relocation market: TX, CA, or WA"
       ],
       "skills": [
@@ -2027,21 +2168,26 @@
         "ai",
         "api",
         "aws",
-        "azure",
-        "cloud",
-        "gcp",
-        "generative-ai",
+        "distributed-training",
+        "fine-tuning",
+        "gpu",
+        "hipaa",
         "llm",
+        "llm-evaluation",
         "machine-learning",
-        "observability",
+        "nlp",
         "python",
-        "rag",
-        "vector-databases"
+        "pytorch",
+        "quantization",
+        "reinforcement-learning",
+        "soap",
+        "tensorrt",
+        "vllm"
       ],
-      "description": "*Job Title: AI Engineer/Lead* *Location: Dallas, TX(Onsite)* *Position Type: Full Time Opportunity* ** *Job Description:* Hands-on experience building production-grade GenAI/ML solutions using LLMs, RAG, agents, Python, APIs, vector databases, evaluation/observability, and cloud platforms such as Azure, AWS, or Google Cloud Platform. ** *What We Are Looking For* * Strong hands-on experience with *production-grade AI/GenAI implementations* , not only POCs. * Experience in *RAG, agentic AI, LLM integration and enterprise AI applications*. * For Architects, ability to engage with customers, translate business problems into AI solutions, and driv…",
-      "experience_years_min": null,
+      "description": "*Job title:* ML Engineer / Researcher, Large Language Models *WORK AUTHORIZATION* Must be authorized to work in the U.S.; we are unable to sponsor visas for this role. *About Knowtex* Knowtex is building the future of voice AI operating systems for clinicians, transforming how healthcare documentation happens at the point of care. We are growing fast across both commercial health systems and federal healthcare, and our ambient documentation platform is scaling to thousands of clinicians across hundreds of specialties. We are at an inflection point where advances in language models and clinical AI can fundamentally change how clinicians intera…",
+      "experience_years_min": 4,
       "salary": null,
-      "is_new": false
+      "is_new": true
     },
     {
       "id": "senior-ai-engineer-pure-insurance-dvrvzwdh",
@@ -2091,7 +2237,7 @@
       "description": "About the Role. --------------- PURE Insurance is actively investing in our data, analytics, data science, machine learning (ML), and artificial intelligence (AI) capabilities. We are building IDEAS (Innovation in Data Engineering, Analytics & Science), a centralized Data & AI department that brings together specialists across data architecture, engineering, analytics, governance, and advanced modeling. This structure creates opportunities for collaboration and impact across every function of the insurance ecosystem, including Claims, Underwriting, Actuarial, Product, Distribution, and Finance. We are seeking a Senior AI Engineer to design, d…",
       "experience_years_min": 2,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "staff-applied-ai-engineer-toolkit-peregrine-7llvdbuw",
@@ -2189,106 +2335,48 @@
       "is_new": false
     },
     {
-      "id": "senior-machine-learning-engineer-sapitbusinesssysteme-5wuifach",
-      "title": "Senior Machine Learning Engineer",
-      "company": "SAPITBusinessSysteme",
-      "location": "Palo Alto, CALIFORNIA, us",
-      "work_mode": "hybrid",
-      "posted_at": "2026-12-01T03:33:44Z",
+      "id": "senior-software-engineer-ai-ml-genai-google-zkdbn7i6",
+      "title": "Senior Software Engineer, AI/ML GenAI",
+      "company": "Google",
+      "location": "Mountain View, CA",
+      "work_mode": "not specified",
+      "posted_at": "2026-12-15T06:00:00Z",
       "url": "",
-      "source": "smartrecruiters",
+      "source": "indeed",
       "countries": [
         "us"
       ],
       "regions": [
         "north_america"
       ],
-      "family": "Agentic AI",
-      "score": 61,
+      "family": "RAG & Retrieval",
+      "score": 60,
       "why": [
-        "Role match: machine learning",
-        "Core match: llm, rag, agentic ai, ai agent, multi-agent",
+        "Role match: genai",
+        "Core match: generative ai, genai, llm, agentic ai",
+        "Stack match: python, nlp",
         "Target relocation market: TX, CA, or WA"
       ],
       "skills": [
-        "accessibility",
         "agentic-ai",
         "ai",
-        "ci-cd",
-        "cloud",
-        "cloud-native",
+        "computer-vision",
+        "cpp",
+        "distributed-computing",
+        "fine-tuning",
+        "generative-ai",
+        "google-ads",
         "llm",
-        "mlops",
-        "observability",
-        "rag",
-        "sap"
+        "machine-learning",
+        "model-deployment",
+        "model-evaluation",
+        "networking",
+        "nlp",
+        "python",
+        "system-design"
       ],
-      "description": "*What you'll bring:* You design and run AI agent systems independently. These systems are implemented to achieve business goals. You create scalable AI architectures. This ensures accuracy, reliability, compliance, and a good user experience. * A solid background in designing agent architectures. Experience with orchestrating agent workflows and working with multi-agent systems. Knowledge of patterns for enterprise integration. * Advanced expertise in semantic retrieval, RAG optimization, and context engineering for production LLM applications. * Strong grounding in AI safety, governance controls, security, and compliance for enterprise AI de…",
-      "experience_years_min": null,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "8so-senior-ai-engineer-ai-agent-mcp-access-softwaremind-x5sxv634",
-      "title": "[8SO] Senior AI Engineer – AI Agent & MCP Access",
-      "company": "softwaremind",
-      "location": "Buenos Aires, Buenos Aires, ar",
-      "work_mode": "remote",
-      "posted_at": "2026-12-10T21:11:42Z",
-      "url": "",
-      "source": "smartrecruiters",
-      "countries": [
-        "ar",
-        "bo",
-        "br",
-        "ca",
-        "cl",
-        "co",
-        "cr",
-        "do",
-        "ec",
-        "gp",
-        "gt",
-        "hn",
-        "mq",
-        "mx",
-        "ni",
-        "pa",
-        "pe",
-        "pr",
-        "py",
-        "sv",
-        "us",
-        "uy",
-        "ve"
-      ],
-      "regions": [
-        "latam",
-        "north_america"
-      ],
-      "family": "Agentic AI",
-      "score": 60,
-      "why": [
-        "Role match: ai engineer",
-        "Core match: llm, ai agent, model context protocol, mcp",
-        "Stack match: azure, aws",
-        "Remote US/North America — verify eligibility"
-      ],
-      "skills": [
-        "agentic-ai",
-        "ai",
-        "aws",
-        "azure",
-        "entra-id",
-        "llm",
-        "mcp",
-        "nist",
-        "oauth",
-        "openid",
-        "owasp"
-      ],
-      "description": "We are currently looking for an experienced *Senior AI Engineer – AI Agent & MCP Access* to join our team. Join a short, high-impact assessment for a US-based communications services company modernizing its identity estate across on-premises, AWS, Azure and three Entra ID tenants. As part of a senior nearshore team, you will assess how up to 10 AI agents and their MCP servers authenticate and what they can reach, and design controls so agents cannot bypass identity and security controls. *This is a 1 to 2 month project with possible extension.* *We're currrently hiring for all Latin America* *Expectations - the experience you need* * 90% Engl…",
-      "experience_years_min": 5,
+      "description": "In most instances, this position requires in-person interviews as part of the hiring process. Note: By applying to this position you will have an opportunity to share your preferred working location from the following: *Mountain View, CA, USA; Pittsburgh, PA, USA*. *Minimum qualifications:* ------------------------- * Bachelor’s degree or equivalent practical experience. * 5 years of experience with software development in C++ and Python. * 3 years of experience with end-to-end Machine Learning (e.g., model deployment, model evaluation, data processing, debugging). * 1 year of experience with GenAI techniques (e.g., LLMs, Multi-Modal, Large V…",
+      "experience_years_min": 1,
       "salary": null,
       "is_new": true
     },
@@ -2624,148 +2712,6 @@
       "is_new": false
     },
     {
-      "id": "senior-machine-learning-engineer-rubrik-wu6qzr4e",
-      "title": "Senior Machine Learning Engineer",
-      "company": "Rubrik",
-      "location": "Palo Alto, CA",
-      "work_mode": "not specified",
-      "posted_at": "2026-12-12T00:05:15Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "GenAI / LLM",
-      "score": 58,
-      "why": [
-        "Role match: machine learning",
-        "Core match: llm, mcp",
-        "Stack match: python, pytorch, azure, model serving, fine-tuning",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "agentic-ai",
-        "ai",
-        "ai-enablement",
-        "azure",
-        "cloud",
-        "cross-functional-collaboration",
-        "data-mining",
-        "data-pipelines",
-        "deep-learning",
-        "fine-tuning",
-        "gap-analysis",
-        "google-adk",
-        "gpu",
-        "litellm",
-        "llm",
-        "machine-learning",
-        "mcp",
-        "model-evaluation",
-        "near-miss-reporting",
-        "observability"
-      ],
-      "description": "************************ *About the Team & Role:* ************************ We're building *SAGE* , Rubrik's Semantic AI Governance Engine, which is the first system designed to monitor, govern, and remediate autonomous AI agents in real time. SAGE powers Rubrik Agent Cloud: enterprises define governance policies in natural language, and SAGE's custom small language models act as judges on every agent action. These models are fast enough to sit in the live request path and accurate enough that customers trust them with allow/block decisions on production traffic. At its core, SAGE is \"LLM-as-judge\" applied to AI governance, utilizing the same …",
-      "experience_years_min": 2,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "senior-machine-learning-engineer-applied-intelligence-anduril-industries-ntsu6d5i",
-      "title": "Senior Machine Learning Engineer (Applied Intelligence)",
-      "company": "Anduril Industries",
-      "location": "Santa Ana, California, United States",
-      "work_mode": "not specified",
-      "posted_at": "2026-12-11T22:32:28Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "AI / ML Platform",
-      "score": 58,
-      "why": [
-        "Role match: machine learning",
-        "Core match: llm, rag",
-        "Stack match: python, pytorch, tensorflow, mlflow, kubernetes",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "ai",
-        "airflow",
-        "automation",
-        "business-operations",
-        "cloud",
-        "computer-vision",
-        "data-annotation",
-        "data-engineering",
-        "data-governance",
-        "data-ingestion",
-        "data-pipelines",
-        "data-quality",
-        "deep-learning",
-        "docker",
-        "erp",
-        "event-driven-architecture",
-        "gpu",
-        "iot",
-        "itar",
-        "kubeflow"
-      ],
-      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, senso…",
-      "experience_years_min": 6,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "staff-machine-learning-engineer-vlm-llm-waymo-myd6m7ja",
-      "title": "Staff Machine Learning Engineer – VLM/LLM",
-      "company": "waymo",
-      "location": "Mountain View, CA, USA; San Francisco, CA, USA; New York City, NY, USA",
-      "work_mode": "hybrid",
-      "posted_at": "2026-12-09T17:27:54Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "GenAI / LLM",
-      "score": 57,
-      "why": [
-        "Role match: machine learning, llm",
-        "Core match: llm",
-        "Stack match: python, pytorch, tensorflow, fine-tuning",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "agentic-ai",
-        "ai",
-        "cpp",
-        "deep-learning",
-        "fine-tuning",
-        "jax",
-        "llm",
-        "machine-learning",
-        "python",
-        "pytorch",
-        "reinforcement-learning",
-        "tensorflow"
-      ],
-      "description": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens…",
-      "experience_years_min": 5,
-      "salary": null,
-      "is_new": false
-    },
-    {
       "id": "senior-machine-learning-engineer-unity-ai-unity-technologies-sf-qncn4xd5",
       "title": "Senior Machine Learning Engineer, Unity AI",
       "company": "Unity Technologies SF",
@@ -2850,56 +2796,6 @@
       ],
       "description": "*Position: AI Lead/ Engineer* *Location:* *Princeton, NJ, Dallas, TX, Santa Clara, CA, Chicago* , IL, and other US locations based on customer demand. *Full Time/Permanent* *Priority Profiles* *AI Architects:* Strong experience designing and delivering enterprise-grade AI/GenAI solutions, including LLMs, RAG, agentic AI, cloud AI platforms, architecture, security, scalability, and production deployment. *AI Engineers:* Hands-on experience building production-grade GenAI/ML solutions using LLMs, RAG, agents, Python, APIs, vector databases, evaluation/observability, and cloud platforms such as Azure, AWS, or GCP.",
       "experience_years_min": null,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "sr-software-engineer-ml-engineer-uber-7fgcnpnl",
-      "title": "Sr Software Engineer - ML Engineer",
-      "company": "Uber",
-      "location": "San Francisco, California, United States",
-      "work_mode": "remote",
-      "posted_at": "2026-12-01T00:00:00Z",
-      "url": "",
-      "source": "uber",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Agentic AI",
-      "score": 57,
-      "why": [
-        "Role match: ml engineer",
-        "Core match: genai, llm, embeddings",
-        "Stack match: python, fine-tuning, lora",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "agentic-ai",
-        "ai",
-        "cassandra",
-        "cloud",
-        "computer-vision",
-        "cpp",
-        "deep-learning",
-        "embeddings",
-        "fine-tuning",
-        "generative-ai",
-        "hive",
-        "java",
-        "kafka",
-        "llm",
-        "machine-learning",
-        "neural-networks",
-        "oop",
-        "python",
-        "quantization",
-        "spark"
-      ],
-      "description": "*About the team* Earners (drivers and couriers) are an integral part of Uber’s multi-sided marketplace. They provide the time and the means to move people and things. Importantly, they enable the connection between the physical and digital world to make the movement happen at the push of a button for everyone, everywhere. Within Uber, the Earner Intelligence team plays a critical role in earners’ journey as the team is responsible for building AI/ML systems across earner onboarding, activation, early life cycle, and resurrection. The team employs a variety of ML/AI techniques, spanning from causal ML meta learners, supervised ML, RL multi-arm…",
-      "experience_years_min": 4,
       "salary": null,
       "is_new": false
     },
@@ -3089,51 +2985,6 @@
       "is_new": false
     },
     {
-      "id": "remote-staff-engineer-applied-ai-mapssg-catsone-com-tqevmojg",
-      "title": "Remote Staff Engineer, Applied AI",
-      "company": "mapssg.catsone.com",
-      "location": "US, Remote",
-      "work_mode": "remote",
-      "posted_at": "2026-12-09T00:05:59Z",
-      "url": "",
-      "source": "catsone",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Agentic AI",
-      "score": 55,
-      "why": [
-        "Role match: applied ai",
-        "Core match: llm, rag, multi-agent",
-        "Stack match: python, aws",
-        "Remote US/North America — verify eligibility"
-      ],
-      "skills": [
-        "agentic-ai",
-        "ai",
-        "api",
-        "automation",
-        "aws",
-        "cloud",
-        "llm",
-        "llm-evaluation",
-        "observability",
-        "postgresql",
-        "python",
-        "rag",
-        "rdbms",
-        "react",
-        "typescript"
-      ],
-      "description": "******************************************************** Staff Software Engineer – Applied AI / Agentic Workflows ******************************************************** *Location:* Fully Remote – United States *Compensation:* $220,000–$270,000 base salary + equity *Employment Type:* Full-time ----------------- About the Company ----------------- Our client is a recently funded Series A technology startup transforming the consumer legal services industry through artificial intelligence, intelligent automation, and data-driven decision-making. The company is building technology that helps consumers exercise their legal rights and recover mone…",
-      "experience_years_min": null,
-      "salary": null,
-      "is_new": false
-    },
-    {
       "id": "enterprise-applied-ai-engineer-assembly-ai-6brbavm5",
       "title": "Enterprise Applied AI Engineer",
       "company": "Assembly AI",
@@ -3186,52 +3037,52 @@
       "is_new": false
     },
     {
-      "id": "sr-ai-engineer-it-logicmonitor-l4jf6x5y",
-      "title": "Lead AI Engineer - IT",
-      "company": "LogicMonitor",
-      "location": "Austin, TX",
-      "work_mode": "not specified",
-      "posted_at": "2026-12-08T18:16:16Z",
+      "id": "sr-ai-ml-engineer-remote-unitedhealth-group-cnx5pqfk",
+      "title": "Sr AI/ML Engineer - Remote",
+      "company": "Optum Health Financial Tech",
+      "location": "Eden Prairie, Minnesota, United States",
+      "work_mode": "remote",
+      "posted_at": "2026-12-14T00:00:00Z",
       "url": "",
-      "source": "greenhouse",
+      "source": "radancy",
       "countries": [
         "us"
       ],
       "regions": [
         "north_america"
       ],
-      "family": "Machine Learning",
-      "score": 55,
+      "family": "Agentic AI",
+      "score": 54,
       "why": [
-        "Role match: ai engineer",
-        "Core match: llm, model context protocol, mcp",
-        "Stack match: python, aws",
-        "Target relocation market: TX, CA, or WA"
+        "Role match: ml engineer",
+        "Core match: generative ai, langchain",
+        "Stack match: python, kubernetes, azure, aws",
+        "Remote US/North America — verify eligibility"
       ],
       "skills": [
         "agentic-ai",
+        "agile",
         "ai",
-        "api",
-        "assembly",
-        "authentication",
+        "analytics",
+        "angular",
         "aws",
-        "aws-bedrock",
+        "azure",
         "cloud",
-        "javascript",
-        "llm",
-        "mcp",
-        "observability",
-        "okta",
-        "python",
-        "secrets-management",
-        "serverless",
-        "sql",
-        "test-automation",
-        "typescript",
-        "workflow-orchestration"
+        "containerization",
+        "cybersecurity",
+        "data-analytics",
+        "data-science",
+        "docker",
+        "fhir",
+        "generative-ai",
+        "hipaa",
+        "hl7",
+        "java",
+        "kubernetes",
+        "langchain"
       ],
-      "description": "*About Us:* We love going to work and think you should too. Our team is dedicated to trust, customer obsession, agility, and striving to be better everyday. These values serve as the foundation of our culture, guiding our actions and driving us towards excellence. We foster a culture of performance and recognition, allowing us to transform growth as we enable our employees to do the best work of their careers. *This role is open to candidates based in or near Austin, TX.* Our Austin office is based in the vibrant San Jacinto Center downtown with breathtaking views of Lady Bird Lake. At LogicMonitor, we hire within our Centers of Energy—vibran…",
-      "experience_years_min": 5,
+      "description": "Optum Tech is a global leader in health care innovation. Our teams develop cutting-edge solutions that help people live healthier lives and help make the health system work better for everyone. From advanced data analytics and AI to cybersecurity, we use innovative approaches to solve some of health care's most complex challenges. Your contributions here have the potential to change lives. Ready to build the next breakthrough? Join us in making healthcare work better for everyone through people-led, responsible AI while *Caring. Connecting. Growing together.* ** As a Sr AI/ML Engineer within Optum, you will be part of an innovative engineerin…",
+      "experience_years_min": 2,
       "salary": null,
       "is_new": false
     },
@@ -3467,7 +3318,7 @@
       "description": "*About Us:* We love going to work and think you should too. Our team is dedicated to trust, customer obsession, agility, and striving to be better everyday. These values serve as the foundation of our culture, guiding our actions and driving us towards excellence. We foster a culture of performance and recognition, allowing us to transform growth as we enable our employees to do the best work of their careers. *This role is open to candidates based in or near San Francisco, CA.* At LogicMonitor, we hire within our Centers of Energy—vibrant locations where our teams connect, collaborate, and innovate. To learn more about life at LogicMonitor, …",
       "experience_years_min": 6,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "sr-applied-ai-engineer-disney-worldwide-services-inc-betpqfh4",
@@ -3745,83 +3596,6 @@
       "is_new": false
     },
     {
-      "id": "senior-machine-learning-engineer-personalization-spotify-4k3kscdc",
-      "title": "Senior Machine Learning Engineer, Personalization",
-      "company": "Spotify",
-      "location": "Location not listed",
-      "work_mode": "remote",
-      "posted_at": "2026-12-01T06:32:15Z",
-      "url": "",
-      "source": "jobgether",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "RAG & Retrieval",
-      "score": 54,
-      "why": [
-        "Role match: machine learning",
-        "Core match: llm, embeddings",
-        "Stack match: python, pytorch, tensorflow, distributed systems",
-        "Remote US/North America — verify eligibility"
-      ],
-      "skills": [
-        "ai",
-        "deep-learning",
-        "distributed-systems",
-        "embeddings",
-        "llm",
-        "machine-learning",
-        "model-evaluation",
-        "python",
-        "pytorch",
-        "recommendation-systems",
-        "tensorflow"
-      ],
-      "description": "This a Full Remote job, the offer is available from: United States, Massachusetts (USA), New York (USA) We are looking for a Senior Machine Learning Engineer to join the Deepend team within Personalization. Our team is working at the forefront of machine learning innovation, leveraging cutting-edge large language models (LLMs) and advanced deep learning techniques to shape the future of personalization. You will have the opportunity to tackle complex technical challenges, explore emerging AI technologies, and translate state-of-the-art research into scalable, production-ready solutions that deliver more relevant, engaging, and personalized ex…",
-      "experience_years_min": null,
-      "salary": null,
-      "is_new": true
-    },
-    {
-      "id": "senior-staff-machine-learning-engineer-llm-vlm-model-architecture-optimization-waymo-ieqf3aqp",
-      "title": "Senior Staff Machine Learning Engineer, LLM/VLM Model Architecture & Optimization",
-      "company": "waymo",
-      "location": "Mountain View, CA, USA; San Francisco, CA, USA;",
-      "work_mode": "not specified",
-      "posted_at": "2026-12-07T19:48:03Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "GenAI / LLM",
-      "score": 53,
-      "why": [
-        "Role match: machine learning, llm",
-        "Core match: llm",
-        "Stack match: pytorch, multimodal",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "computer-vision",
-        "deep-learning",
-        "jax",
-        "llm",
-        "machine-learning",
-        "pytorch"
-      ],
-      "description": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens…",
-      "experience_years_min": 7,
-      "salary": null,
-      "is_new": false
-    },
-    {
       "id": "staff-machine-learning-engineer-delivery-search-uber-rku675sx",
       "title": "Staff Machine Learning Engineer- Delivery Search",
       "company": "Uber",
@@ -3940,7 +3714,7 @@
       "description": "About the Role -------------- Join a B2B AI company building a process intelligence platform. You will develop production AI systems that turn complex enterprise data into structured, useful insights. What You'll Do -------------- * Build and maintain retrieval, context construction, model selection, structured extraction, and orchestration systems using hosted AI models. * Improve the quality and reliability of AI features through evaluation datasets, regression tests, guardrails, verification, and fallback paths. * Monitor production systems, diagnose failures, and address latency, cost, retries, and other operational concerns. * Work acros…",
       "experience_years_min": 5,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "staff-machine-learning-engineer-unity-technologies-sf-5atuht7h",
@@ -4213,6 +3987,47 @@
       "is_new": false
     },
     {
+      "id": "senior-machine-learning-engineer-service-now-5ujtczxz",
+      "title": "Senior Machine Learning Engineer",
+      "company": "Service Now",
+      "location": "Santa Clara, CA 95054",
+      "work_mode": "not specified",
+      "posted_at": "2026-12-14T06:00:00Z",
+      "url": "",
+      "source": "indeed",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "Agentic AI",
+      "score": 48,
+      "why": [
+        "Role match: machine learning",
+        "Core match: genai, agentic ai",
+        "Stack match: distributed systems",
+        "Target relocation market: TX, CA, or WA"
+      ],
+      "skills": [
+        "agentic-ai",
+        "ai",
+        "api",
+        "cloud",
+        "crm",
+        "distributed-systems",
+        "generative-ai",
+        "llm",
+        "machine-learning",
+        "servicenow",
+        "solution-design"
+      ],
+      "description": "*About us* It all started in sunny San Diego, California in 2004 when a visionary engineer, Fred Luddy, saw the potential to transform how we work. Fast forward to today — ServiceNow stands as a global market leader, bringing innovative AI-enhanced technology to over 8,100 customers, including 85% of the Fortune 500®. Our intelligent cloud-based platform seamlessly connects people, systems, and processes to empower organizations to find smarter, faster, and better ways to work. But this is just the beginning of our journey. Join us as we pursue our purpose to make the world work better for everyone. * The role* We are looking for a Senior Mac…",
+      "experience_years_min": null,
+      "salary": null,
+      "is_new": true
+    },
+    {
       "id": "machine-learning-engineer-applied-product-lead-staff-yobi-pthhzqim",
       "title": "Machine Learning Engineer - Applied / Product (Lead / Staff+)",
       "company": "Yobi",
@@ -4337,229 +4152,43 @@
       "is_new": false
     },
     {
-      "id": "senior-software-engineer-data-agentic-ai-acceldata-zbtf7yjf",
-      "title": "Senior Software Engineer (Data & Agentic AI)",
-      "company": "acceldata",
-      "location": "Campbell, CA, United States",
-      "work_mode": "not specified",
-      "posted_at": "2026-12-11T00:02:08Z",
+      "id": "senior-machine-learning-platform-engineer-reddit-gbtlwbbc",
+      "title": "Senior Machine Learning Platform Engineer",
+      "company": "Reddit",
+      "location": "Location not listed",
+      "work_mode": "remote",
+      "posted_at": "2026-12-15T00:00:00Z",
       "url": "",
-      "source": "wttj",
+      "source": "remote100k",
       "countries": [
         "us"
       ],
       "regions": [
         "north_america"
       ],
-      "family": "Agentic AI",
-      "score": 47,
-      "why": [
-        "Role match: agentic",
-        "Core match: agentic ai",
-        "Stack match: python, kubernetes, distributed systems",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "agentic-ai",
-        "ai",
-        "automation",
-        "cloud",
-        "cloud-native",
-        "containerization",
-        "distributed-systems",
-        "git",
-        "java",
-        "kubernetes",
-        "linux",
-        "observability",
-        "python",
-        "test-automation"
-      ],
-      "description": "* As we expand our engineering presence in the United States, we’re building a founding team of engineers who will contribute to the next generation of our Data & Agentic AI platform * We’re looking for a Senior Software Engineer to join our growing engineering team in Campbell, California * You’ll help build and evolve backend services and distributed systems that power enterprise data and AI workloads * The work spans multiple areas of our platform, including data infrastructure, observability, performance, reliability, and intelligent automation * This isn’t a role limited to maintaining one product or technology. You’ll have opportunities…",
-      "experience_years_min": 5,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "senior-machine-learning-engineer-driver-refinement-validation-waymo-ejwqje4d",
-      "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
-      "company": "waymo",
-      "location": "Mountain View, CA, USA; San Francisco, CA, USA",
-      "work_mode": "not specified",
-      "posted_at": "2026-12-10T21:59:37Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Machine Learning",
-      "score": 47,
-      "why": [
-        "Role match: machine learning",
-        "Core match: llm",
-        "Stack match: python, pytorch, tensorflow",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "computer-vision",
-        "cpp",
-        "data-mining",
-        "deep-learning",
-        "feature-engineering",
-        "fine-tuning",
-        "jax",
-        "llm",
-        "machine-learning",
-        "model-evaluation",
-        "prompt-engineering",
-        "python",
-        "pytorch",
-        "reinforcement-learning",
-        "rlhf",
-        "tensorflow"
-      ],
-      "description": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens…",
-      "experience_years_min": 5,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "senior-software-engineer-data-agentic-ai-acceldata-xegefqa5",
-      "title": "Senior Software Engineer - Data & Agentic AI",
-      "company": "Acceldata",
-      "location": "Campbell, CA",
-      "work_mode": "onsite",
-      "posted_at": "2026-12-08T06:00:00Z",
-      "url": "",
-      "source": "indeed",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Agentic AI",
-      "score": 47,
-      "why": [
-        "Role match: agentic",
-        "Core match: agentic ai",
-        "Stack match: python, kubernetes, distributed systems",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "agentic-ai",
-        "ai",
-        "automation",
-        "cloud",
-        "cloud-native",
-        "containerization",
-        "distributed-systems",
-        "git",
-        "java",
-        "kubernetes",
-        "linux",
-        "observability",
-        "python",
-        "test-automation"
-      ],
-      "description": "As we expand our engineering presence in the United States, we're building a founding team of engineers who will contribute to the next generation of our Data & Agentic AI platform. *The Opportunity* ----------------- We're looking for a *Senior Software Engineer* to join our growing engineering team in Campbell, California. You'll help build and evolve backend services and distributed systems that power enterprise data and AI workloads. The work spans multiple areas of our platform, including data infrastructure, observability, performance, reliability, and intelligent automation. This isn't a role limited to maintaining one product or techn…",
-      "experience_years_min": 5,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "staff-machine-learning-engineer-mapping-waymo-37onud4o",
-      "title": "Staff Machine Learning Engineer, Mapping",
-      "company": "waymo",
-      "location": "Mountain View, CA, USA",
-      "work_mode": "hybrid",
-      "posted_at": "2026-12-09T23:17:00Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "GenAI / LLM",
-      "score": 45,
-      "why": [
-        "Role match: machine learning",
-        "Core match: generative ai",
-        "Stack match: pytorch, tensorflow",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "ai",
-        "automation",
-        "computer-vision",
-        "cpp",
-        "data-mining",
-        "deep-learning",
-        "generative-ai",
-        "gis",
-        "jax",
-        "machine-learning",
-        "pytorch",
-        "tensorflow"
-      ],
-      "description": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens…",
-      "experience_years_min": 8,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "staff-mlops-engineer-aidash-inc-xxicxm6y",
-      "title": "Staff Software Engineer, AI Platform (Model Inference)",
-      "company": "AiDASH, Inc.",
-      "location": "Palo Alto, California, United States",
-      "work_mode": "hybrid",
-      "posted_at": "2026-12-11T09:12:15Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "AI / ML Platform",
+      "family": "RAG & Retrieval",
       "score": 44,
       "why": [
-        "Role match: ai platform",
-        "Stack match: kubernetes, aws, model serving, multimodal",
-        "Target relocation market: TX, CA, or WA"
+        "Role match: machine learning",
+        "Stack match: python, pytorch, tensorflow, kubernetes",
+        "Remote US/North America — verify eligibility"
       ],
       "skills": [
         "ai",
-        "aws",
-        "backbone",
-        "ci-cd",
         "cloud",
-        "computer-vision",
-        "containerization",
-        "data-pipelines",
-        "data-science",
-        "disaster-recovery",
-        "docker",
-        "gpu",
+        "data-ingestion",
+        "feature-engineering",
         "kubernetes",
         "machine-learning",
-        "mlops",
-        "model-deployment",
-        "quantization",
-        "sagemaker",
-        "test-automation",
-        "time-series"
+        "python",
+        "pytorch",
+        "spark",
+        "tensorflow"
       ],
-      "description": "*About AiDASH* AiDASH is leading the PreventionFirst™movement for electric utilities and transforming grid resilience through its pioneering platform that unifies vegetation, asset, storm, and wildfire intelligence. Powered by SatelliteFirst™ Inspection & Monitoring, AiDASH delivers comprehensive visibility across the entire grid at the right frequency and budget, using the right data modality. More than 200 customers trust AiDASH to keep the lights on, spend where it counts, and defend every decision, Securing Tomorrow across every mile of the grid. Learn more at The PreventionFirst movement is growing, and so is the recognition behind it. I…",
-      "experience_years_min": 3,
+      "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. *Who We Are:* The Machine Learning Platform team at Reddit is a high-impact team that owns the infrastructure that powers recommendations, content discovery, user and content quantification, while…",
+      "experience_years_min": 5,
       "salary": null,
-      "is_new": false
+      "is_new": true
     },
     {
       "id": "senior-machine-learning-engineer-physical-ai-and-synthetic-data-nvidia-zgcjrjj6",
@@ -4640,7 +4269,7 @@
       "description": "*Job Title:* Lead, Machine Learning Engineer *Department:* Robot Intelligence *Employment Type:* Full-Time *FLSA Status:* Exempt *Location:* Pensacola, FL or Houston, TX *Travel:* 10% *Who We Are* Persona is building humanoid robots for the most demanding environments in heavy industry - shipyards, steel mills, fabrication facilities, and offshore platforms - performing welding, grinding, maintenance, inspection, and material-handling work that is dangerous, physically demanding, and increasingly difficult to staff. We are backed by leading strategic and financial investors and engaged with global industrial leaders across Korea, Japan, the U…",
       "experience_years_min": 6,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "senior-machine-learning-engineer-localization-torcrobotics-eqdglwgi",
@@ -4765,7 +4394,7 @@
       "description": "* Roblox serves over 100 million people every day across a platform that is constantly evolving — and behind every experience is infrastructure that has to work, every time, at massive scale. The Reliability team at Roblox operates at the depth and breadth of the Roblox stack. Availability of the platform is a key company goal. We are hiring our first Principal Machine Learning engineer within our team * As a Principal Machine Learning Engineer within Reliability, you will set the 3-5 year technical strategy and architectural blueprint for how machine learning systems/practices can be leveraged to improve the reliability of the overall Roblox…",
       "experience_years_min": 5,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "principal-machine-learning-engineer-reliability-roblox-rutiv6iw",
@@ -4848,52 +4477,6 @@
       ],
       "description": "*be part of a team that values safety, inclusion, and excellence* we are one of the largest U.S. railroads transporting the nation's freight across 28 western states and 3 Canadian provinces. as a member of our team, you will play a role in supporting the movement of essential products and materials that help feed, clothe, supply, and power communities throughout America and the world. *bnsf | tech:* innovating and transforming the future of freight rail *bnsf | tech* is the technology division making BNSF the preeminent freight and mobility company in north america. *are you ready to drive change?* if you are passionate about making a differ…",
       "experience_years_min": 2,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "staff-tlm-machine-learning-sentry-tower-anduril-industries-twhjic2j",
-      "title": "Staff Machine Learning Engineer, Computer Vision",
-      "company": "Anduril Industries",
-      "location": "Irvine, California, United States",
-      "work_mode": "not specified",
-      "posted_at": "2026-12-11T22:32:28Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Machine Learning",
-      "score": 42,
-      "why": [
-        "Role match: machine learning",
-        "Stack match: python, pytorch, tensorflow",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "ai",
-        "ci-cd",
-        "computer-vision",
-        "cpp",
-        "deep-learning",
-        "gpu",
-        "jax",
-        "lidar",
-        "linux",
-        "machine-learning",
-        "networking",
-        "onnx",
-        "python",
-        "pytorch",
-        "sensor-fusion",
-        "tensorflow",
-        "tensorrt"
-      ],
-      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, senso…",
-      "experience_years_min": 6,
       "salary": null,
       "is_new": false
     },
@@ -5073,7 +4656,7 @@
       "company": "The Trade Desk",
       "location": "Bellevue",
       "work_mode": "not specified",
-      "posted_at": "2026-12-04T02:41:34Z",
+      "posted_at": "2026-12-03T15:53:08Z",
       "url": "",
       "source": "greenhouse",
       "countries": [
@@ -5248,43 +4831,41 @@
       "is_new": false
     },
     {
-      "id": "senior-ai-ml-engineer-usa-data-science-ua-trvdat7r",
-      "title": "Senior AI/ML Engineer (USA)",
-      "company": "Data Science UA",
-      "location": "Location not listed",
+      "id": "principal-data-scientist-applied-ai-for-science-tempus-tchn4qfp",
+      "title": "Principal Data Scientist, Applied AI for Science",
+      "company": "Tempus",
+      "location": "Chicago, IL",
       "work_mode": "remote",
-      "posted_at": "2026-12-01T15:37:07Z",
+      "posted_at": "2026-12-14T06:00:00Z",
       "url": "",
-      "source": "cleverstaff",
+      "source": "indeed",
       "countries": [
         "us"
       ],
       "regions": [
         "north_america"
       ],
-      "family": "GenAI / LLM",
-      "score": 41,
+      "family": "Agentic AI",
+      "score": 40,
       "why": [
-        "Role match: ml engineer",
-        "Core match: llm",
+        "Role match: applied ai",
+        "Stack match: python, multimodal",
         "Remote US/North America — verify eligibility"
       ],
       "skills": [
+        "agentic-ai",
         "ai",
-        "bigquery",
-        "data-engineering",
-        "data-pipelines",
+        "bioinformatics",
+        "data-governance",
         "data-science",
-        "dataform",
-        "dbt",
         "llm",
         "machine-learning",
-        "sql"
+        "python"
       ],
-      "description": "Data Science UA is a service company with deep expertise in AI and Data Science. Our story started in 2016 with the first Data Science UA Conference in Kyiv, and since then, we’ve built one of the largest AI communities in Europe. About the role: We're looking for a Senior AI/ML Engineer to join our client's team and build and evaluate LLM-based agents that work with structured data. Full-time engagement. Duration: 6+ months. Based in the USA. Responsibilities: - Design, build and deploy LLM agents that operate on structured data. - Develop evaluation frameworks for LLM agents, including evaluation datasets and quality metrics. - Write and op…",
+      "description": "*Passionate about precision medicine and advancing the healthcare industry?* Recent advancements in underlying technology have finally made it possible for AI to impact clinical care in a meaningful way. Tempus' proprietary platform connects an entire ecosystem of real-world evidence to deliver real-time, actionable insights to physicians, providing critical information about the right treatments for the right patients, at the right time. Which gene or protein is worth a drug program, and which lab experiment would show it? AI agents can now run the analysis behind questions like these in an afternoon, and a model's prediction can choose the …",
       "experience_years_min": null,
       "salary": null,
-      "is_new": false
+      "is_new": true
     },
     {
       "id": "senior-detection-and-deception-engineer-applied-ai-intelligence-jobgether-acc3rnqj",
@@ -5330,7 +4911,7 @@
       "description": "*This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior Detection and Deception Engineer, Applied AI, Intelligence based in United States.* Join a team advancing internet-scale security intelligence by developing the sensors and detection capabilities that reveal adversary activity across the internet. In this senior engineering role, you will help shape the architecture, deployment strategy, and operational model for distributed detection and deception infrastructure. Working across Security, SRE, Data Engineering, Research, Product, and Legal, you will balan…",
       "experience_years_min": 7,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "sr-ml-engineer-clinical-automation-sodalis-inc-vv5n2lok",
@@ -5367,7 +4948,7 @@
       "description": "Hybrid in Palo Alto (Mon / Wed / Thurs) · $200K–$230K base + meaningful early-stage equity + full benefits ------------- About Sodalis ------------- Specialty pharmacy is where the most complex and expensive drugs reach the most in-need patients, and it still runs on faxes, phone tag, and manual data entry. Patients wait weeks for therapies that can't wait. Sodalis is building AI agents that run those operations end to end: reading and validating prescriptions, handling phone calls, and moving prescriptions through eligibility and fulfillment. The ambition goes beyond that. We want to be the rails every specialty prescription runs on, and the…",
       "experience_years_min": 5,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "sr-machine-learning-engineer-autonomy-42dot-hgm62ls2",
@@ -5400,49 +4981,6 @@
         "pytorch"
       ],
       "description": "***************************** *We are looking for the best* ***************************** ---------- *About Us* ---------- 42dot is a mobility AI company committed to solving mobility challenges with software and AI. As the Global Software Center of Hyundai Motor Group, 42dot pioneers the future of mobility by advancing the development of software-defined vehicles. We develop safety-first, user-centric software-defined vehicle technologies that deliver the latest performance through continuous updates like smartphones. By advancing software and AI technology, 42dot envisions a world where everything is connected and moves autonomously through…",
-      "experience_years_min": 5,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "staff-machine-learning-engineer-risk-gusto-iwyu75d7",
-      "title": "Staff Machine Learning Engineer - Risk",
-      "company": "Gusto",
-      "location": "San Francisco, CA - Hybrid",
-      "work_mode": "hybrid",
-      "posted_at": "2026-12-10T17:45:18Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Machine Learning",
-      "score": 40,
-      "why": [
-        "Role match: machine learning",
-        "Stack match: python, nlp",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "ai",
-        "anomaly-detection",
-        "candidate-experience",
-        "data-science",
-        "fintech",
-        "llm",
-        "machine-learning",
-        "neural-networks",
-        "nlp",
-        "predictive-modeling",
-        "prototyping",
-        "python",
-        "random-forest",
-        "xgboost"
-      ],
-      "description": "*About Gusto* At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve. All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our Total Rewards philosophy. AI is a funda…",
       "experience_years_min": 5,
       "salary": null,
       "is_new": false
@@ -5484,47 +5022,6 @@
       "description": "*Job Title:* Senior Engineer I, Machine Learning *Department:* Robot Intelligence *Employment Type:* Full-Time *FLSA Status:* Exempt *Location:* Houston, TX *Travel:* 10% *Who We Are* Persona is building humanoid robots for the most demanding environments in heavy industry - shipyards, steel mills, fabrication facilities, and offshore platforms - performing welding, grinding, maintenance, inspection, and material-handling work that is dangerous, physically demanding, and increasingly difficult to staff. We are backed by leading strategic and financial investors and engaged with global industrial leaders across Korea, Japan, the United States,…",
       "experience_years_min": 3,
       "salary": null,
-      "is_new": true
-    },
-    {
-      "id": "senior-machine-learning-engineer-mapping-general-motors-europe-jhyfctu4",
-      "title": "Senior Machine Learning Engineer - Mapping",
-      "company": "General Motors Europe",
-      "location": "Location not listed",
-      "work_mode": "remote",
-      "posted_at": "2026-12-09T08:31:37Z",
-      "url": "",
-      "source": "jobgether",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Machine Learning",
-      "score": 40,
-      "why": [
-        "Role match: machine learning",
-        "Stack match: python, fine-tuning",
-        "Remote US/North America — verify eligibility"
-      ],
-      "skills": [
-        "3d-reconstruction",
-        "automation",
-        "cloud",
-        "computer-vision",
-        "cpp",
-        "data-pipelines",
-        "fine-tuning",
-        "gis",
-        "lidar",
-        "machine-learning",
-        "postgis",
-        "python"
-      ],
-      "description": "This is a fully remote job, the offer is available from: Washington (USA) *Job Description* *About the Team* Our Mapping organization is building national-scale, next-generation mapping systems that move beyond static HD maps toward automated, algorithmic and ML-assisted map reconstruction pipelines powered by onboard sensor data. These systems form a critical foundation for localization, perception, simulation, and autonomy at scale. The Role -------- We are looking for a Senior Software Engineer to design and build the mapping algorithms and geospatial data systems behind automated map reconstruction and maintenance within our Mapping Engin…",
-      "experience_years_min": 3,
-      "salary": null,
       "is_new": false
     },
     {
@@ -5533,7 +5030,7 @@
       "company": "The Trade Desk",
       "location": "Bellevue",
       "work_mode": "not specified",
-      "posted_at": "2026-12-04T02:41:34Z",
+      "posted_at": "2026-12-01T20:22:00Z",
       "url": "",
       "source": "greenhouse",
       "countries": [
@@ -5599,6 +5096,41 @@
         "reinforcement-learning"
       ],
       "description": "*XPENG* is a leading smart technology company at the forefront of innovation, integrating advanced AI and autonomous driving technologies into its vehicles, including electric vehicles (EVs), electric vertical take-off and landing (eVTOL) aircraft, and robotics. With a strong focus on intelligent mobility, XPENG is dedicated to reshaping the future of transportation through cutting-edge R&D in AI, machine learning, and smart connectivity. With this mission, we are looking for passionated machine learning engineers who will develop robotics technology together with us to shape the new future of humanoid robots. You will work on a lean team wit…",
+      "experience_years_min": null,
+      "salary": null,
+      "is_new": false
+    },
+    {
+      "id": "senior-machine-learning-engineer-robotics-xpeng-motors-zcaj7h66",
+      "title": "Senior Machine Learning Engineer, Robotics",
+      "company": "XPENG Motors",
+      "location": "Santa Clara, CA",
+      "work_mode": "not specified",
+      "posted_at": "2026-12-11T19:50:49Z",
+      "url": "",
+      "source": "greenhouse",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "Machine Learning",
+      "score": 38,
+      "why": [
+        "Role match: machine learning",
+        "Stack match: python",
+        "Target relocation market: TX, CA, or WA"
+      ],
+      "skills": [
+        "ai",
+        "deep-learning",
+        "distributed-training",
+        "machine-learning",
+        "python",
+        "reinforcement-learning"
+      ],
+      "description": "*XPENG* is a leading smart technology company at the forefront of innovation, integrating advanced AI and autonomous driving technologies into its vehicles, including electric vehicles (EVs), electric vertical take-off and landing ( eVTOL ) aircraft, and robotics. With a strong focus on intelligent mobility, XPENG is dedicated to reshaping the future of transportation through cutting-edge R&D in AI, machine learning , and smart connectivity. With this mission, we are looking for passionated machine learning engineers who will develop robotics technology together with us to shape the new future of humanoid robots. You will work on a lean team …",
       "experience_years_min": null,
       "salary": null,
       "is_new": true
@@ -5718,40 +5250,6 @@
       "is_new": false
     },
     {
-      "id": "technical-lead-manager-machine-learning-maneuvering-tech-waymo-6fcsi6xo",
-      "title": "Technical Lead Manager, Machine Learning, Maneuvering Tech",
-      "company": "waymo",
-      "location": "Mountain View, California, USA; San Francisco, California, USA",
-      "work_mode": "hybrid",
-      "posted_at": "2026-12-10T04:01:48Z",
-      "url": "",
-      "source": "greenhouse",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Machine Learning",
-      "score": 38,
-      "why": [
-        "Role match: machine learning",
-        "Stack match: python",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "cpp",
-        "deep-learning",
-        "machine-learning",
-        "python",
-        "sql"
-      ],
-      "description": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens…",
-      "experience_years_min": 1,
-      "salary": null,
-      "is_new": false
-    },
-    {
       "id": "senior-software-development-engineer-scala-2-3-fp-spark-sql-rdb-ai-agentic-development-euroimmun-qvglm5h4",
       "title": "Senior Software Development Engineer (Scala 2/3 FP, Spark, SQL/RDB, AI/Agentic Development)",
       "company": "Euroimmun",
@@ -5795,6 +5293,74 @@
       "is_new": false
     },
     {
+      "id": "machine-learning-engineer-applied-product-lead-staff-jobgether-7i2y7akt",
+      "title": "Machine Learning Engineer - Applied / Product (Lead / Staff+)",
+      "company": "Jobgether",
+      "location": "US",
+      "work_mode": "remote",
+      "posted_at": "2026-12-14T12:19:11Z",
+      "url": "",
+      "source": "lever",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "Machine Learning",
+      "score": 36,
+      "why": [
+        "Role match: machine learning",
+        "Remote US/North America — verify eligibility"
+      ],
+      "skills": [
+        "ai",
+        "airflow",
+        "bazel",
+        "ci-cd",
+        "gdpr",
+        "github",
+        "machine-learning",
+        "recommendation-systems",
+        "spark",
+        "strategic-partnerships"
+      ],
+      "description": "*This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Machine Learning Engineer - Applied / Product (Lead / Staff+) based in United States.* We are looking for an experienced Machine Learning Engineer to lead the development of innovative, ML-powered products that transform how organizations leverage behavioral intelligence and personalization. In this senior leadership role, you will combine hands-on engineering expertise with strategic direction, helping shape product architecture, modeling systems, and technical roadmaps. You will drive the development of new solu…",
+      "experience_years_min": null,
+      "salary": null,
+      "is_new": true
+    },
+    {
+      "id": "senior-ai-ml-engineer-solar-ai-camera-trailer-rq3dc7tv",
+      "title": "Senior AI/ML Engineer",
+      "company": "Solar AI Camera Trailer",
+      "location": "Remote",
+      "work_mode": "remote",
+      "posted_at": "2026-12-14T06:00:00Z",
+      "url": "",
+      "source": "indeed",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "Machine Learning",
+      "score": 36,
+      "why": [
+        "Role match: ml engineer",
+        "Remote US/North America — verify eligibility"
+      ],
+      "skills": [
+        "ai",
+        "computer-vision"
+      ],
+      "description": "Department Engineering Location Remote (US) or Scottsdale, AZ Employment Type Full-time ---------------- *About the role* ---------------- Lead the next generation of computer vision models powering SCT+ threat detection — from training pipelines to on-device inference. You'll work alongside a tight-knit team that ships fast and treats craft as non-negotiable. SCT+ is a mission-driven business protecting real customers from real losses every day, and the work you do here directly translates to incidents prevented in the field. ---------------- *What you'll do* ---------------- * Drive day-to-day execution within Engineering, partnering with c…",
+      "experience_years_min": null,
+      "salary": null,
+      "is_new": true
+    },
+    {
       "id": "senior-machine-learning-engineer-core-development-anduril-industries-vxkmipfg",
       "title": "Senior Machine Learning Engineer (Core Development)",
       "company": "Anduril Industries",
@@ -5821,7 +5387,7 @@
       "description": "* Full Family Health Coverage * 16 Weeks Paid Parental Leave for All Caregivers * Family Planning & Support * Incentivized Time Off * Mental Health Resources * Financial Planning * Unlimited Provisions * Professional Development",
       "experience_years_min": 5,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "senior-software-engineer-enterprise-ai-platform-openart-4t6uxdj5",
@@ -5865,38 +5431,6 @@
       ],
       "description": "****************************************************** Senior/Staff Software Engineer, Enterprise AI Platform ****************************************************** ***************** *🎨 About OpenArt* ***************** OpenArt is an AI storytelling and visual creation platform used by millions of creators worldwide. We're building the next generation of creative tools powered by cutting-edge AI — enabling anyone to create videos, visuals, characters, and stories with unprecedented speed and imagination. We believe the future of creativity is AI-native, and we're shaping that future. ******************** *🚀 Why Join OpenArt* ******************…",
       "experience_years_min": 5,
-      "salary": null,
-      "is_new": false
-    },
-    {
-      "id": "staff-machine-learning-engineer-machine-learning-search-relevance-service-now-3vuxbs4j",
-      "title": "Staff Machine Learning Engineer - Machine Learning - Search Relevance",
-      "company": "Service Now",
-      "location": "Mountain View, CA",
-      "work_mode": "not specified",
-      "posted_at": "2026-12-09T06:00:00Z",
-      "url": "",
-      "source": "indeed",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "RAG & Retrieval",
-      "score": 36,
-      "why": [
-        "Role match: machine learning",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "ai",
-        "go",
-        "machine-learning",
-        "servicenow"
-      ],
-      "description": "*About us* It all started when engineer Fred Luddy wrote code that automated a tedious task for his coworker, Phyllis. She cried tears of joy. That moment inspired Fred to build a company that could do that for everyone—freeing people from busywork so they could focus on meaningful work. Today, ServiceNow is the Super Intelligence Control Tower for business reinvention. Our ServiceNow AI platform brings together any AI, any data, and any workflow—helping 85% of the Fortune 500® work smarter, faster, and better. We're building an AI-native culture where technology and talent are unstoppable together. And we're just getting started. Join us to …",
-      "experience_years_min": null,
       "salary": null,
       "is_new": false
     }
