@@ -1,134 +1,84 @@
 # Daily AI/ML job shortlist
 
-Generated: 2026-12-19T02:14:08+00:00
-Matches: **94** · New since last run: **25**
+Generated: 2026-12-20T01:56:36+00:00
+Matches: **95** · New since last run: **15**
 
 Open `index.html` through a web server for filters and private browser-only tracking.
 
 ## Best new matches
 
-### 76 · [Sr. Staff/Principal AI Engineer - IT Business Applications]() — Palo Alto Networks
+### 76 · [Senior AI Engineer]() — Logic20/20
 
-Santa Clara, CA, US · Agentic AI · 2026-12-14T00:00:00Z  
-Role match: ai engineer; Core match: genai, llm, rag, multi-agent, embeddings
+Oakland, CA, us · Agentic AI · 2026-12-19T02:08:28Z  
+Role match: ai engineer; Core match: generative ai, genai, large language model, llm, rag
 
-### 66 · [Senior AI/ML Applied Scientist]() — UnitedHealth Group
+### 64 · [Principal AI Engineer]() — Patterson Companies
 
-Bellevue, Washington, USA · RAG & Retrieval · 2026-12-18T21:59:54Z  
-Role match: applied scientist; Core match: generative ai, genai, llm, rag
-
-### 66 · [Senior Machine Learning Engineer ]() — EvenUp
-
-Hybrid - San Francisco · RAG & Retrieval · 2026-12-18T06:37:42Z  
-Role match: machine learning; Core match: generative ai, rag, embeddings, langchain
-
-### 64 · [Principal AI Engineer]() — Patterson
-
-MN - Remote · RAG & Retrieval · 2026-12-17T00:00:00Z  
+Minnesota, USA · RAG & Retrieval · 2026-12-19T22:12:03Z  
 Role match: ai engineer; Core match: large language model, llm, rag, retrieval augmented generation
 
-### 63 · [Staff Machine Learning & MLOps Engineer]() — Tranzeal Incorporated
+### 63 · [GLO - Senior AI Engineer (Programmer V)]() — CAPPS
 
-Irvine, CA · Agentic AI · 2026-12-18T08:56:36Z  
-Role match: machine learning; Core match: generative ai, rag, agentic ai
+Austin, Texas, USA · Agentic AI · 2026-12-19T22:05:49Z  
+Role match: ai engineer; Core match: generative ai, rag, vector search, embeddings, mcp
 
-### 59 · [Staff Applied AI Engineer (AI Infrastructure)]() — Peregrine
+### 63 · [Sr. Staff Machine Learning Engineer]() — Tranzeal, Inc.
 
-San Francisco, United States · Machine Learning · 2026-12-18T00:16:07Z  
-Role match: ai engineer, applied ai; Core match: llm
+Los Angeles, California, USA · Agentic AI · 2026-12-19T00:22:23Z  
+Role match: machine learning; Core match: rag, langchain, langgraph
 
-### 59 · [Senior AI Engineer]() — Cadence
+### 56 · [Forward Deployed AI Engineer]() — Logic20/20
 
-SAN JOSE · RAG & Retrieval · 2026-12-11T00:00:00Z  
-Role match: ai engineer; Core match: llm, rag, retrieval augmented generation
+Oakland, CA, us · Agentic AI · 2026-12-19T02:07:25Z  
+Role match: ai engineer; Core match: llm, rag
 
-### 55 · [Founding AI Engineer]() — Provn, Inc.
+### 56 · [Senior Software Engineer, Machine Learning]() — NVIDIA
 
-Seattle, WA 98105 · Agentic AI · 2026-12-18T06:00:00Z  
-Role match: ai engineer; Core match: rag, vector search, mcp
+US, CA, Santa Clara · Agentic AI · 2026-12-17T00:00:00Z  
+Role match: machine learning; Core match: generative ai, llm, agentic ai, multi-agent
 
-### 48 · [Senior Machine Learning Engineer]() — recruitingfromscratch
+### 54 · [Sr. Machine Learning Researcher]() — AKASA
 
-San Francisco, CA, Seattle, WA, Onsite · Machine Learning · 2026-12-18T18:13:05Z  
-Role match: machine learning; Stack match: python, pytorch, tensorflow, kubernetes, azure
+Remote - United States · GenAI / LLM · 2026-12-17T18:29:40Z  
+Role match: machine learning; Core match: genai, llm
 
-### 48 · [Principal AI/ML Engineer Remote Nationwide or Office-Based in MN/DC]() — Optum
+### 52 · [Senior AI Engineer]() — embeddedinsurance
 
-Minnetonka, MN · Agentic AI · 2026-12-18T06:00:00Z  
-Role match: ml engineer; Core match: generative ai, agentic ai
+Location not listed · Agentic AI · 2026-12-18T00:00:00Z  
+Role match: ai engineer; Core match: retrieval augmented generation, multi-agent
 
-### 47 · [Senior Software Engineer - AI Platform ]() — Hamsa
+### 51 · [Staff Software Engineer, AI Platform]() — Headway
 
-United States · RAG & Retrieval · 2026-12-18T12:41:56Z  
-Role match: ai platform; Core match: mcp
+Remote · Agentic AI · 2026-12-18T22:49:35Z  
+Role match: ai platform; Core match: ai agent
 
-### 47 · [Senior Machine Learning/Computer Vision Engineer]() — Parallel Systems
+### 49 · [Staff Machine Learning Infrastructure Engineer | Research Platform Engineering #5062]() — GRAIL
 
-Los Angeles, United States · Agentic AI · 2026-12-18T00:15:33Z  
-Role match: machine learning; Core match: multi-agent
-
-### 46 · [Principal Applied AI Engineer, ChatSRE]() — OpenAI
-
-Mountain View · Machine Learning · 2026-12-18T00:26:54Z  
-Role match: ai engineer, applied ai; Stack match: python
-
-### 46 · [Senior AI Engineer]() — Topsort
-
-San Francisco, United States · AI / ML Platform · 2026-12-18T00:14:07Z  
-Role match: ai engineer; Stack match: python, pytorch, tensorflow, azure, aws
-
-### 46 · [Staff AI/ML Engineer, Edge Intelligence (R6292)]() — Shield AI Inc
-
-San Mateo, California, USA · AI / ML Platform · 2026-12-17T16:28:46Z  
-Role match: ml engineer; Stack match: pytorch, tensorflow, fine-tuning, multimodal, distributed systems
-
-### 44 · [Staff ML Engineer]() — Tranzeal, Inc.
-
-Irvine, California, USA · AI / ML Platform · 2026-12-17T20:18:47Z  
-Role match: ml engineer; Stack match: python, pytorch, kubernetes, aws
-
-### 44 · [Staff Machine Learning Engineer]() — Unity
-
-Mountain View, CA, USA · Machine Learning · 2026-12-16T00:00:00Z  
-Role match: machine learning; Stack match: python, pytorch, kubernetes, distributed systems
-
-### 43 · [Staff Machine Learning Engineer (Content Understanding)]() — Pinterest
-
-United States; San Francisco, United States · RAG & Retrieval · 2026-12-18T00:16:36Z  
+Sunnyvale, CA · Machine Learning · 2026-12-19T04:15:38Z  
 Role match: machine learning; Core match: llm
 
-### 43 · [Staff Machine Learning Engineer, Pricing and Customization]() — Hopper
+### 48 · [Senior ML Engineer, Applied AI]() — Firestorm
 
-Europe Only · Machine Learning · 2026-12-17T20:20:07Z  
-Role match: machine learning; Core match: agentic ai
+San Diego, USA · RAG & Retrieval · 2026-12-18T22:15:56Z  
+Role match: ml engineer, applied ai; Stack match: python, fine-tuning
 
-### 42 · [Senior Machine Learning Engineer]() — Clear Capital | CubiCasa | restb.ai
+### 48 · [Principal AI/ML Engineer Remote Nationwide or Office-Based in MN/DC]() — UHC Operations and Experience
 
-Remote · Machine Learning · 2026-12-18T06:00:00Z  
-Role match: machine learning; Stack match: python, aws, distributed systems
+Minnetonka, Minnesota, United States · Agentic AI · 2026-12-18T00:00:00Z  
+Role match: ml engineer; Core match: generative ai, agentic ai
 
-### 40 · [Staff ML Engineer, Edge Inference]() — Shield AI Inc
+### 47 · [AI Engineer, Backend: Agent Systems & Orchestration]() — Altera AI, Inc.
 
-San Mateo, California, USA · AI / ML Platform · 2026-12-17T16:33:06Z  
-Role match: ml engineer; Stack match: python, pytorch
+United States · Agentic AI · 2026-12-20T00:14:41Z  
+Role match: ai engineer; Core match: multi-agent
 
-### 38 · [Senior Machine Learning Engineer]() — Raydar
+### 46 · [Senior AI Engineer]() — ServiceTitan
 
-San Francisco, California, United States · Machine Learning · 2026-12-18T00:00:00Z  
-Role match: machine learning; Stack match: python
+California Remote · Agentic AI · 2026-12-19T01:10:39Z  
+Role match: ai engineer; Stack match: python, azure, aws, multimodal, nlp
 
-### 36 · [Applied AI Delivery Lead (Spanish-Speaking) - San Francisco]() — OpenAI
+### 36 · [ServiceNow Solution Consultant - AI Engineer - Senior Manager]() — PricewaterhouseCoopers LLP
 
-San Francisco · Machine Learning · 2026-12-18T19:59:50Z  
-Role match: applied ai; Target relocation market: TX, CA, or WA
-
-### 36 · [Senior/Staff Software Engineer, Enterprise AI Platform]() — Creatify
-
-San Carlos, CA · AI / ML Platform · 2026-12-18T02:39:14Z  
-Role match: ai platform; Target relocation market: TX, CA, or WA
-
-### 36 · [Senior/Staff Software Engineer, Enterprise AI Platform]() — Embedding VC
-
-San Carlos, CA · AI / ML Platform · 2026-12-17T06:00:00Z  
-Role match: ai platform; Target relocation market: TX, CA, or WA
+Austin, Texas, USA · Machine Learning · 2026-12-18T22:08:09Z  
+Role match: ai engineer; Target relocation market: TX, CA, or WA
 
