@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T01:56:36+00:00",
+  "generated_at": "2026-12-21T02:08:45+00:00",
   "source": "freehire.me public API",
-  "count": 95,
-  "new_count": 15,
+  "count": 93,
+  "new_count": 4,
   "warnings": [],
   "jobs": [
     {
@@ -306,56 +306,6 @@
       "is_new": false
     },
     {
-      "id": "sr-ai-ml-engineer-remote-nationwide-or-office-based-in-mn-dc-optum-insight-engineering-2kornrax",
-      "title": "Sr AI/ML Engineer - Remote Nationwide or Office-Based in MN/DC",
-      "company": "Optum Insight Engineering",
-      "location": "San Francisco, California, United States",
-      "work_mode": "remote",
-      "posted_at": "2026-12-17T00:00:00Z",
-      "url": "",
-      "source": "radancy",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Agentic AI",
-      "score": 82,
-      "why": [
-        "Role match: ml engineer",
-        "Core match: generative ai, llm, rag, retrieval augmented generation, agentic ai",
-        "Stack match: python, pytorch, tensorflow, kubernetes, azure",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "agentic-ai",
-        "ai",
-        "analytics",
-        "api",
-        "aws",
-        "azure",
-        "bigquery",
-        "ci-cd",
-        "cloud",
-        "cloud-native",
-        "containerization",
-        "data-ingestion",
-        "distributed-systems",
-        "docker",
-        "fhir",
-        "gcp",
-        "generative-ai",
-        "github",
-        "github-actions",
-        "hl7"
-      ],
-      "description": "Optum Insight is improving the flow of health data and information to create a more connected system. We remove friction and drive alignment between care providers and payers, and ultimately consumers. Our deep expertise in the industry and innovative technology empower us to help organizations reduce costs while improving risk management, quality and revenue growth. Ready to help us deliver results that improve lives? Join us in making healthcare work better for everyone through people-led, responsible AI while *Caring. Connecting. Growing together.* ** As a Senior AI/ML Engineer on Optum AI's AI Platform Team within Optum Insight, you will …",
-      "experience_years_min": 1,
-      "salary": null,
-      "is_new": false
-    },
-    {
       "id": "senior-generative-ai-engineer-cognizant-j4fo2gzm",
       "title": "Senior Generative AI Engineer",
       "company": "Cognizant",
@@ -497,56 +447,6 @@
       ],
       "description": "We are seeking a highly experienced, hands-on, forward-deployed AI engineer to work directly with our enterprise clients on production-grade generative AI solutions. Across engagements, you will build large language model (LLM) applications, retrieval-augmented generation (RAG) solutions, and AI agents, along with the LLMOps, evaluation, and monitoring capabilities that make them reliable, measurable, secure, and production-ready. *Key responsibilities* * LLMOps pipelines: Build reusable evaluation pipelines, test harnesses, and release quality gates integrated into CI/CD, with model/prompt version traceability. * AI application evaluation: B…",
       "experience_years_min": 3,
-      "salary": null,
-      "is_new": true
-    },
-    {
-      "id": "principal-ai-ml-engineer-jobgether-6wsynh3b",
-      "title": "Principal AI/ML Engineer",
-      "company": "Jobgether",
-      "location": "US",
-      "work_mode": "remote",
-      "posted_at": "2026-12-16T07:03:17Z",
-      "url": "",
-      "source": "lever",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Agentic AI",
-      "score": 76,
-      "why": [
-        "Role match: ml engineer",
-        "Core match: generative ai, retrieval augmented generation, agentic ai, multi-agent, langgraph",
-        "Stack match: python, pytorch, tensorflow, aws",
-        "Remote US/North America — verify eligibility"
-      ],
-      "skills": [
-        "ab-testing",
-        "agentic-ai",
-        "agile",
-        "ai",
-        "anthropic",
-        "autogen",
-        "aws",
-        "ci-cd",
-        "crewai",
-        "data-governance",
-        "data-science",
-        "design-patterns",
-        "dynatrace",
-        "feature-engineering",
-        "gdpr",
-        "generative-ai",
-        "git",
-        "hipaa",
-        "huggingface",
-        "langgraph"
-      ],
-      "description": "*This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Principal AI/ML Engineer based in the United States.* The Principal AI/ML Engineer is a senior hands-on engineering role focused on transforming advanced AI and machine learning strategies into reliable, scalable production solutions. You will combine deep technical expertise with delivery leadership, driving engineering execution and helping teams overcome complex technical challenges. Working across AI engineering, architecture, product, and business functions, you will influence implementation decisions and ens…",
-      "experience_years_min": 7,
       "salary": null,
       "is_new": false
     },
@@ -799,6 +699,56 @@
       "experience_years_min": 7,
       "salary": null,
       "is_new": false
+    },
+    {
+      "id": "senior-staff-applied-ai-engineer-enterprise-ai-solutions-snorkel-ai-rnix2kmd",
+      "title": "Senior/Staff Applied AI Engineer (Enterprise AI Solutions)",
+      "company": "Snorkel AI",
+      "location": "United States; San Francisco, United States; New York, United States",
+      "work_mode": "remote",
+      "posted_at": "2026-12-21T00:18:38Z",
+      "url": "",
+      "source": "wttj",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "Agentic AI",
+      "score": 72,
+      "why": [
+        "Role match: ai engineer, applied ai",
+        "Core match: llm, rag, retrieval augmented generation, langgraph",
+        "Stack match: python, pytorch, fine-tuning, fastapi",
+        "Target relocation market: TX, CA, or WA"
+      ],
+      "skills": [
+        "agentic-ai",
+        "ai",
+        "airflow",
+        "api",
+        "crewai",
+        "data-modeling",
+        "data-science",
+        "deep-learning",
+        "faiss",
+        "fastapi",
+        "fine-tuning",
+        "generative-ai",
+        "huggingface",
+        "langgraph",
+        "llamaindex",
+        "llm",
+        "machine-learning",
+        "pandas",
+        "pre-sales",
+        "prompt-engineering"
+      ],
+      "description": "* As an Applied AI Engineer, you’ll research and utilize state-of-the-art Gen AI and machine learning (ML) techniques to successfully deliver solutions to our customers * You will work directly with our customers to understand their business and technical needs and design and deliver AI solutions to solve them * You will also help define Snorkel’s Applied AI tooling by translating repeatable real-world challenges into reusable solution recipes, workflows, best practices, and platform-level capabilities that become part of Snorkel’s next generation of AI tooling * We move fast and are constantly prototyping and innovating new ways to deliver v…",
+      "experience_years_min": 5,
+      "salary": null,
+      "is_new": true
     },
     {
       "id": "senior-applied-ai-engineer-cogniify-ofryicgy",
@@ -1328,7 +1278,7 @@
       "description": "**Patterson isn't just a place to work, it's a partner that cares about your success.** One of the distinguishing marks of our company is the talented people who embrace the people-first, always advancing, and results-driven culture. Professional growth abounds in this motivating environment. We value the diverse talents and experiences our employees bring to Patterson and believe that they build a stronger and successful organization. *Job Summary* The Artificial Intelligence (AI) Engineer Principal is responsible for designing, developing, deploying, and optimizing enterprise AI solutions and the underlying infrastructure required to suppor…",
       "experience_years_min": 4,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "principal-ai-engineer-patterson-ebwd6fm6",
@@ -1426,7 +1376,7 @@
       "description": "*Job Description* Requisition Title: GLO Senior AI Engineer (Programmer V) *The Texas General Land Office* is seeking a Programmer V (Senior AI Engineer) within the Information Technology Services Department of the agency. Performs highly advanced (seniorlevel) AI engineering work for the Information Technology Services Department. The Senior AI Engineer designs, develops, and implements enterprise AI and Generative AI solutions that support TxGLO s business and technology priorities. The role focuses on building productionready AI applications, developing and integrating AI/ML models, and leveraging platforms such as Snowflake and Snowflake …",
       "experience_years_min": 7,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "sr-staff-machine-learning-engineer-tranzeal-inc-lrxikoyx",
@@ -1476,7 +1426,7 @@
       "description": "*********************************** Sr. Staff Machine Learning Engineer *********************************** *Job Summary* We are seeking a hands-on Staff Machine Learning Engineer to design, develop, and deploy production-grade machine learning solutions across forecasting, optimization, anomaly detection, and predictive analytics. This role will own the end-to-end ML lifecycle, from model development and experimentation to deployment, monitoring, and continuous improvement. The ideal candidate combines strong ML expertise, software engineering skills, and experience building scalable production systems on AWS. *Key Responsibilities* * Develo…",
       "experience_years_min": 3,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "staff-machine-learning-mlops-engineer-tranzeal-incorporated-otg22a2m",
@@ -1872,49 +1822,6 @@
       "is_new": false
     },
     {
-      "id": "staff-applied-ai-engineer-ai-infrastructure-peregrine-l5snataw",
-      "title": "Staff Applied AI Engineer (AI Infrastructure)",
-      "company": "Peregrine",
-      "location": "San Francisco, United States",
-      "work_mode": "hybrid",
-      "posted_at": "2026-12-18T00:16:07Z",
-      "url": "",
-      "source": "wttj",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "Machine Learning",
-      "score": 59,
-      "why": [
-        "Role match: ai engineer, applied ai",
-        "Core match: llm",
-        "Stack match: python, kubernetes, aws, fine-tuning, distributed systems",
-        "Target relocation market: TX, CA, or WA"
-      ],
-      "skills": [
-        "ai",
-        "aws",
-        "datadog",
-        "distributed-systems",
-        "fedramp",
-        "fine-tuning",
-        "gpu",
-        "infrastructure-as-code",
-        "kubernetes",
-        "langfuse",
-        "llm",
-        "observability",
-        "python"
-      ],
-      "description": "* AI Infrastructure, part of our Applied AI team, owns the platform under every Peregrine AI product: the Assistant, AI Toolkit agents, Bolt AI, and Custom Apps. That platform covers model access across several providers, the runtime that runs long-lived agents, per-conversation sandboxes, and the tracing behind all of it. It is deployed across commercial and government clouds in several countries * This is a staff-level role with real architectural ownership. You’ll set the direction for how we route and serve models, how agent execution stays durable at scale, and how we bring our own models into production. The problems are hard in ways fe…",
-      "experience_years_min": 5,
-      "salary": null,
-      "is_new": false
-    },
-    {
       "id": "senior-ai-engineer-cadence-design-systems-2fztckdr",
       "title": "Senior AI Engineer",
       "company": "Cadence Design Systems",
@@ -2056,7 +1963,7 @@
       "description": "We are seeking a Forward Deployed AI Engineer to design, build, and deploy AI solutions across our client engagements, working directly with business leaders, end users, and subject matter experts to turn operational challenges into working applications, from early prototypes through production. Your current focus will be our engagement with our client’s central AI team, identifying high-value AI opportunities across its business units and delivering them as secure, production-ready applications built on shared, reusable engineering patterns, while also supporting other opportunities across our portfolio as needs arise. *Key Responsibilities*…",
       "experience_years_min": 8,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "senior-software-engineer-machine-learning-nvidia-kjvtykyp",
@@ -2097,7 +2004,7 @@
       "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see…",
       "experience_years_min": 8,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ai-genai-lead-techridge-inc-nxi6cx2x",
@@ -2459,7 +2366,7 @@
       "description": "*About AKASA* AKASA is building the future of healthcare by developing AI-native solutions for some of healthcare’s most complex, consequential work. Our customers include the most innovative health systems in the country, like Cleveland Clinic, Mayo Clinic, NewYork-Presbyterian, Duke, Stanford, and Johns Hopkins. Our customer base represents 1 in 10 inpatient discharges across the United States and more than $180B+ in net patient revenue. Our products help health systems comprehensively capture and communicate the full patient clinical journey. By empowering health systems to streamline their operations, they can focus on what matters most -…",
       "experience_years_min": 2,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "machine-learning-engineer-senior-manager-credit-acceptance-corporation-g4tq7mdy",
@@ -2600,52 +2507,6 @@
       "is_new": false
     },
     {
-      "id": "sr-director-ai-ml-engineering-applied-ai-remote-unitedhealth-group-cy6plsxt",
-      "title": "Sr. Director - AI/ML Engineering- Applied AI - Remote",
-      "company": "UnitedHealth Group",
-      "location": "Eden Prairie, Minnesota, USA",
-      "work_mode": "remote",
-      "posted_at": "2026-12-06T16:08:56Z",
-      "url": "",
-      "source": "dice",
-      "countries": [
-        "us"
-      ],
-      "regions": [
-        "north_america"
-      ],
-      "family": "GenAI / LLM",
-      "score": 54,
-      "why": [
-        "Role match: applied ai",
-        "Core match: generative ai, llm",
-        "Stack match: python, azure, aws, nlp",
-        "Remote US/North America — verify eligibility"
-      ],
-      "skills": [
-        "ai",
-        "analytics",
-        "aws",
-        "azure",
-        "cloud",
-        "cybersecurity",
-        "data-analytics",
-        "deep-learning",
-        "fintech",
-        "gcp",
-        "generative-ai",
-        "llm",
-        "machine-learning",
-        "nlp",
-        "python",
-        "saas"
-      ],
-      "description": "Optum Tech is a global leader in health care innovation. Our teams develop cutting-edge solutions that help people live healthier lives and help make the health system work better for everyone. From advanced data analytics and AI to cybersecurity, we use innovative approaches to solve some of health care's most complex challenges. Your contributions here have the potential to change lives. Ready to build the next breakthrough? Join us in making healthcare work better for everyone through people-led, responsible AI while *Caring. Connecting. Growing together.* Optum AI is UnitedHealth Group's enterprise AI team. We are AI/ML scientists and eng…",
-      "experience_years_min": 15,
-      "salary": null,
-      "is_new": false
-    },
-    {
       "id": "senior-ai-engineer-embeddedinsurance-vbq5gx6s",
       "title": "Senior AI Engineer",
       "company": "embeddedinsurance",
@@ -2686,7 +2547,7 @@
       "description": "Job Title: Senior AI Engineer Department: Product & Engineering Location: Remote - US Employment Type: Full-Time Classification: Exempt Advertised Compensation: $160,000 to $200,000 depending on location and experience About the role At Salty, we are building an AI-first insurance business, fundamentally changing how consumers discover, purchase and manage insurance. We are looking for exceptional AI Engineers to design, build and deploy intelligent systems that transform how we operate as a business and engage with consumers. You will work across the entire AI ecosystem, from conversational AI and autonomous agents to intelligent automation,…",
       "experience_years_min": null,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "lead-ai-engineer-sk-hynix-memory-solutions-america-ve24jxet",
@@ -2783,6 +2644,56 @@
       "is_new": false
     },
     {
+      "id": "staff-software-engineer-ai-platform-headway-co-e7vehpqd",
+      "title": "Staff Software Engineer, AI Platform",
+      "company": "Headway.co",
+      "location": "Remote",
+      "work_mode": "remote",
+      "posted_at": "2026-12-20T06:00:00Z",
+      "url": "",
+      "source": "indeed",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "Agentic AI",
+      "score": 51,
+      "why": [
+        "Role match: ai platform",
+        "Core match: ai agent",
+        "Stack match: python, kubernetes, aws, fastapi, distributed systems",
+        "Remote US/North America — verify eligibility"
+      ],
+      "skills": [
+        "agentic-ai",
+        "ai",
+        "anthropic",
+        "api",
+        "automation",
+        "aws",
+        "claude-code",
+        "cloudflare",
+        "cursor",
+        "datadog",
+        "distributed-systems",
+        "dynamodb",
+        "ec2",
+        "eks",
+        "fastapi",
+        "github",
+        "github-actions",
+        "hipaa",
+        "kafka",
+        "kubernetes"
+      ],
+      "description": "---------- *Location* ---------- Remote ----------------- *Employment Type* ----------------- Full time --------------- *Location Type* --------------- Remote ------------ *Department* ------------ All Cost CentersResearch & DevelopmentEngineering & TechnologyEngineering -------------- *Compensation* -------------- * $265K – $315K • Offers Equity We are committed to offering a comprehensive and competitive total rewards package, including robust health and wellness benefits, retirement savings, and meaningful ownership opportunities through equity. Compensation decisions are made holistically, ensuring fairness and alignment with market bench…",
+      "experience_years_min": 8,
+      "salary": null,
+      "is_new": true
+    },
+    {
       "id": "staff-software-engineer-ai-platform-headway-qten645i",
       "title": "Staff Software Engineer, AI Platform",
       "company": "Headway",
@@ -2830,7 +2741,7 @@
       "description": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. *Headway’s mission is to fix this by building a new mental healthcare system everyone can access.* We started by solving the biggest barrier to care: insurance. The admin work - credentialing, claims, payment reconciliation - is a nightmare. We've automated that. But we're going further. Over 90,000 providers across all 50 states run their practice on our software, serving over 2.6 million patients. We are building the best tools for therapists to run their entire practice, reimagining the …",
       "experience_years_min": 8,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ai-ml-engineer-senior-teacher-retirement-system-of-texas-zxikexp4",
@@ -2965,7 +2876,7 @@
       "description": "Our mission is to detect cancer early, when it can be cured. We are working to change the trajectory of cancer mortality and bring stakeholders together to adopt innovative, safe, and effective technologies that can transform cancer care. We are a healthcare company, pioneering new technologies to advance early cancer detection. We have built a multi-disciplinary organization of scientists, engineers, and physicians and we are using the power of next-generation sequencing (NGS), population-scale clinical studies, and state-of-the-art computer science and data science to overcome one of medicine’s greatest challenges. GRAIL is headquartered in…",
       "experience_years_min": 5,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "staff-machine-learning-engineer-evenup-xbah5t7q",
@@ -3008,6 +2919,50 @@
       "is_new": false
     },
     {
+      "id": "principal-ai-ml-engineer-remote-nationwide-or-office-based-in-mn-dc-unitedhealth-group-ze4hf2u7",
+      "title": "Principal AI/ML Engineer Remote Nationwide or Office-Based in MN/DC",
+      "company": "UnitedHealth Group",
+      "location": "Minnetonka, Minnesota, USA",
+      "work_mode": "remote",
+      "posted_at": "2026-12-20T15:57:22Z",
+      "url": "",
+      "source": "dice",
+      "countries": [
+        "us"
+      ],
+      "regions": [
+        "north_america"
+      ],
+      "family": "Agentic AI",
+      "score": 48,
+      "why": [
+        "Role match: ml engineer",
+        "Core match: generative ai, agentic ai",
+        "Stack match: fine-tuning",
+        "Remote US/North America — verify eligibility"
+      ],
+      "skills": [
+        "agentic-ai",
+        "ai",
+        "ai-enablement",
+        "automation",
+        "cloud",
+        "dynatrace",
+        "fine-tuning",
+        "finops",
+        "generative-ai",
+        "machine-learning",
+        "observability",
+        "solution-design",
+        "splunk",
+        "sre"
+      ],
+      "description": "Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, and data they need to feel their best. Here, you will find a culture guided by diversity and inclusion, talented peers, comprehensive benefits, and career development opportunities. Come make an impact on the communities we serve as you help us advance health equity on a global scale. Join us to start *Caring. Connecting. Growing together.* As the senior technical lead for AI/ML in AIOps within Optum Tec…",
+      "experience_years_min": 2,
+      "salary": null,
+      "is_new": true
+    },
+    {
       "id": "senior-ml-engineer-applied-ai-firestorm-37xidob7",
       "title": "Senior ML Engineer, Applied AI",
       "company": "Firestorm",
@@ -3044,7 +2999,7 @@
       "description": "------------ *Who We Are* ------------ At Firestorm, we are building the future of expeditionary defense manufacturing and autonomous systems. Modern conflict has exposed a fundamental problem: the systems needed most by operators are often too expensive, too slow to produce, and too difficult to sustain at scale. Firestorm exists to change that. We develop mission-adaptable aerial systems and deployable manufacturing infrastructure designed to put capability directly into the hands of the warfighter. From modular unmanned aircraft to xCell — our deployable microfactory — our goal is to make defense systems rapidly deployable, adaptable, and …",
       "experience_years_min": 5,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "senior-machine-learning-engineer-recruitingfromscratch-am4vjnnl",
@@ -3181,7 +3136,7 @@
       "description": "Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, and data they need to feel their best. Here, you will find a culture guided by diversity and inclusion, talented peers, comprehensive benefits, and career development opportunities. Come make an impact on the communities we serve as you help us advance health equity on a global scale. Join us to start *Caring. Connecting. Growing together.* As the senior technical lead for AI/ML in AIOps within Optum Tec…",
       "experience_years_min": 2,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ai-engineer-backend-agent-systems-orchestration-altera-ai-inc-yxq3beuk",
@@ -3228,7 +3183,7 @@
       "description": "*AI Engineer, Backend: Agent Systems & Orchestration* *Altera AI* · Remote (US) · Full-time *Senior and Staff levels.* Level is set by interview performance, not title history. *Base:* Senior $150,000–$250,000 · Staff $200,000–$300,000 · *Equity:* meaningful early-employee equity. *Why Altera* Most people facing a lawsuit work with small firms, not big ones. Altera helps small and mid-sized litigation firms draft court filings from their case files, on web and mobile, so they can serve more clients well. Attorneys approve every step that involves legal judgment. We're working with pilot firms and growing quickly. *Remote by design* We're full…",
       "experience_years_min": null,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "senior-software-engineer-ai-platform-hamsa-hcu4iofq",
@@ -3473,7 +3428,7 @@
       "description": "******************** *Senior AI Engineer* ******************** ---------------------- *Ready to be a Titan?* ---------------------- The Senior AI Engineer will design and implement cutting-edge machine learning and agentic systems that power our next generation of customer experiences, including our virtual agents. You will engage with multiple internal teams, including engineering, infrastructure, data science, and growth. You will own how these agents are built, evaluated, and monitored in production. We build for perfection, use Python and the most modern tools on Azure Cloud, have an amazing culture, and love to solve complex, real-time p…",
       "experience_years_min": 2,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "senior-ai-engineer-topsort-4khpw2zc",
@@ -3832,53 +3787,40 @@
       "is_new": false
     },
     {
-      "id": "sr-pd-methodology-engineer-machine-learning-annapurna-labs-u-s-inc-pk6fil4u",
-      "title": "Sr. PD Methodology Engineer, Machine Learning",
-      "company": "Annapurna Labs (U.S.) Inc.",
-      "location": "Austin",
-      "work_mode": "onsite",
-      "posted_at": "2026-12-16T19:55:32Z",
+      "id": "senior-ai-engineer-fresno-summit-advisors-wsrya2zr",
+      "title": "Senior AI Engineer",
+      "company": "Fresno Summit Advisors",
+      "location": "Remote",
+      "work_mode": "remote",
+      "posted_at": "2026-12-19T11:06:46Z",
       "url": "",
-      "source": "devitjobscom",
+      "source": "ashby",
       "countries": [
         "us"
       ],
       "regions": [
         "north_america"
       ],
-      "family": "Machine Learning",
+      "family": "RAG & Retrieval",
       "score": 40,
       "why": [
-        "Role match: machine learning",
-        "Stack match: python, aws",
-        "Target relocation market: TX, CA, or WA"
+        "Role match: ai engineer",
+        "Stack match: python, fine-tuning",
+        "Remote US/North America — verify eligibility"
       ],
       "skills": [
-        "agile",
-        "automation",
-        "aws",
-        "bdd",
-        "c",
-        "cad",
-        "ci-cd",
-        "cloud",
-        "cpp",
-        "fpga",
-        "git",
-        "i2c",
+        "ai",
+        "anthropic",
+        "fine-tuning",
+        "llm",
         "machine-learning",
-        "matlab",
-        "python",
-        "radio-frequency",
-        "rtl",
-        "statistics",
-        "tcl",
-        "tdd"
+        "openai",
+        "python"
       ],
-      "description": "We are Annapurna Labs within Amazon Utility Computing, designing silicon and software that accelerate innovation and power custom cloud solutions. Our custom chips, accelerators, and software stacks help solve complex technical challenges at scale. The role sits on our Cloud-Scale Machine Learning Acceleration team, where we work on the design and optimization of hardware in our data centers, including AWS Inferentia and Trainium systems. We operate across a global cloud infrastructure with data center locations in the U.S., Europe, Singapore, and Japan, and we offer a comprehensive benefits package that includes health coverage, 401(k) match…",
-      "experience_years_min": 3,
+      "description": "*Fresno Summit Advisors* is partnering with the company below to support hiring for this role. As their recruiting partner, we help manage the search from candidate identification and outreach through interview coordination and closing, working closely with the company’s leadership and hiring team throughout the process. This opportunity is being shared on our client’s behalf to expand its reach and connect with exceptional candidates. ****************** Senior AI Engineer ****************** ----- About ----- Fresno Summit Advisors is conducting a confidential search on behalf of a fast-growing Series A startup operating at the intersection o…",
+      "experience_years_min": 2,
       "salary": null,
-      "is_new": false
+      "is_new": true
     },
     {
       "id": "principal-data-scientist-applied-ai-for-science-tempus-tchn4qfp",
@@ -4080,55 +4022,6 @@
       "is_new": false
     },
     {
-      "id": "senior-software-architect-ai-engineer-nadia-solver-ia7jfpig",
-      "title": "Senior Software Architect & AI Engineer",
-      "company": "Nadia Solver",
-      "location": "Argentina, Brazil, Canada, Colombia, Germany, Ireland, Mexico, Netherlands, Poland, Portugal, Spain, United Kingdom, United States",
-      "work_mode": "remote",
-      "posted_at": "2026-12-17T02:43:29Z",
-      "url": "",
-      "source": "himalayas",
-      "countries": [
-        "ar",
-        "br",
-        "ca",
-        "co",
-        "de",
-        "es",
-        "gb",
-        "ie",
-        "mx",
-        "nl",
-        "pl",
-        "pt",
-        "us"
-      ],
-      "regions": [
-        "eu",
-        "latam",
-        "north_america",
-        "uk"
-      ],
-      "family": "Machine Learning",
-      "score": 38,
-      "why": [
-        "Role match: ai engineer",
-        "Stack match: python",
-        "Remote US/North America — verify eligibility"
-      ],
-      "skills": [
-        "ai",
-        "api",
-        "cloud",
-        "llm",
-        "python"
-      ],
-      "description": "This is a fully remote, work from home position. You must live and be authorized to work in one of these countries: United States, Canada, Mexico, Brazil, Argentina, Colombia, United Kingdom, Ireland, Germany, Netherlands, Poland, Portugal or Spain. About Nadia Solver NG --------------------- Nadia Solver NG builds AI-powered tools that help students get unstuck on homework, practice at their own pace, and prepare for exams. Our platform brings together homework assistance, personalized study tools, interactive practice questions, and exam preparation resources. We started with students in Nigeria, with homework help and practice for exams su…",
-      "experience_years_min": 5,
-      "salary": null,
-      "is_new": false
-    },
-    {
       "id": "staff-applied-ai-scientist-taskray-bp2f73rf",
       "title": "Staff Applied AI Scientist",
       "company": "TaskRay",
@@ -4275,7 +4168,7 @@
       "description": "*Industry/Sector* Not Applicable *Specialism* Functional & Industry Technologies *Management Level* Senior Manager *Job Description & Summary* The Opportunity As a ServiceNow Solution Consultant - AI Engineer - Senior Manager, you will help clients design and implement ServiceNow solutions that connect AI capabilities with governance, risk, and compliance workflows within our Advisory practice. In this client-facing role, you will translate business and technology needs into platform configurations, drawing on AI fluency, enterprise architecture, application security, and agile methods to improve how organizations manage cyber, data, and tech…",
       "experience_years_min": 7,
       "salary": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "senior-software-engineer-enterprise-ai-platform-openart-4t6uxdj5",
