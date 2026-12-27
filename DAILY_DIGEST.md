@@ -1,29 +1,34 @@
 # Daily AI/ML job shortlist
 
-Generated: 2026-12-26T03:03:04+00:00
-Matches: **64** · New since last run: **4**
+Generated: 2026-12-27T02:35:35+00:00
+Matches: **66** · New since last run: **5**
 
 Open `index.html` through a web server for filters and private browser-only tracking.
 
 ## Best new matches
 
-### 76 · [Staff Engineer - Agentic AI Enterprise Platform]() — Bosch
+### 67 · [Lead AI/ML Engineer - Remote]() — UnitedHealth Group
 
-Sunnyvale, California, USA · Agentic AI · 2026-12-25T15:56:59Z  
-Role match: agentic; Core match: llm, retrieval augmented generation, agentic ai, multi-agent, langgraph
+Eden Prairie, Minnesota, USA · Agentic AI · 2026-12-26T21:55:12Z  
+Role match: ml engineer; Core match: generative ai, agentic ai, multi-agent, langchain, langgraph
 
-### 49 · [Senior Principal AI/ML Engineer]() — Dragos
+### 64 · [Principal AI Engineer]() — Patterson Companies, Inc.
 
-Remote - United States · Machine Learning · 2026-12-24T00:33:22Z  
-Role match: ml engineer; Core match: langchain
+Location not listed · RAG & Retrieval · 2026-12-18T09:31:26Z  
+Role match: ai engineer; Core match: large language model, llm, rag, retrieval augmented generation
 
-### 48 · [Principal AI/ML Engineer Nationwide or Office]() — Optum
+### 53 · [Principal AI Engineer, AI Systems (Remote)]() — CrowdStrike
 
-Location not listed · Agentic AI · 2026-12-23T23:33:08Z  
-Role match: ml engineer; Core match: generative ai, agentic ai
+Remote · Agentic AI · 2026-12-21T06:00:00Z  
+Role match: ai engineer; Core match: llm, agentic ai, multi-agent
 
-### 45 · [Sr. AI / Machine Learning Platform Engineer - Voice Agents]() — Skyrocket Ventures
+### 47 · [Senior AI/ML Engineer – Drawbridge](https://www.adzuna.com/details/6021669667?utm_medium=api&utm_source=aa2b179f) — Cross Border Talents
 
-San Francisco, CA · Agentic AI · 2026-12-26T00:07:05Z  
-Role match: machine learning; Core match: ai agent
+San Francisco, California · Agentic AI · 2026-12-26T03:28:34Z  
+Role match: ml engineer; Core match: agentic ai
+
+### 45 · [Sr Staff Applied AI Research Engineer]() — Cisco
+
+San Francisco, California, US · Agentic AI · 2026-12-26T00:00:00Z  
+Role match: applied ai; Core match: llm
 
