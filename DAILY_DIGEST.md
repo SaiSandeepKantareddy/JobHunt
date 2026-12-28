@@ -1,34 +1,34 @@
 # Daily AI/ML job shortlist
 
-Generated: 2026-12-27T02:35:35+00:00
-Matches: **66** · New since last run: **5**
+Generated: 2026-12-28T02:52:03+00:00
+Matches: **62** · New since last run: **5**
 
 Open `index.html` through a web server for filters and private browser-only tracking.
 
 ## Best new matches
 
-### 67 · [Lead AI/ML Engineer - Remote]() — UnitedHealth Group
+### 79 · [Senior Software Engineer – Enterprise Agentic AI Platform]() — Bosch Group
 
-Eden Prairie, Minnesota, USA · Agentic AI · 2026-12-26T21:55:12Z  
-Role match: ml engineer; Core match: generative ai, agentic ai, multi-agent, langchain, langgraph
+Sunnyvale, CA, us · Agentic AI · 2026-12-22T21:09:44Z  
+Role match: ai platform, agentic; Core match: llm, retrieval augmented generation, agentic ai, langgraph, mcp
 
-### 64 · [Principal AI Engineer]() — Patterson Companies, Inc.
+### 76 · [Staff Engineer – Agentic AI Enterprise Platform]() — Bosch Group
 
-Location not listed · RAG & Retrieval · 2026-12-18T09:31:26Z  
-Role match: ai engineer; Core match: large language model, llm, rag, retrieval augmented generation
+Sunnyvale, CA, us · Agentic AI · 2026-12-23T20:38:41Z  
+Role match: agentic; Core match: llm, retrieval augmented generation, agentic ai, multi-agent, langgraph
 
-### 53 · [Principal AI Engineer, AI Systems (Remote)]() — CrowdStrike
+### 65 · [Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)(Remote Or Hybrid)]() — Target
 
-Remote · Agentic AI · 2026-12-21T06:00:00Z  
-Role match: ai engineer; Core match: llm, agentic ai, multi-agent
+Brooklyn Park, MN 55445 · Agentic AI · 2026-12-18T06:00:00Z  
+Role match: ai engineer, agentic; Core match: llm, retrieval augmented generation, langchain
 
-### 47 · [Senior AI/ML Engineer – Drawbridge](https://www.adzuna.com/details/6021669667?utm_medium=api&utm_source=aa2b179f) — Cross Border Talents
+### 51 · [Principal AI Consultant, Agentic Solutions]() — Atlas Technica
 
-San Francisco, California · Agentic AI · 2026-12-26T03:28:34Z  
-Role match: ml engineer; Core match: agentic ai
+Location not listed · Agentic AI · 2026-12-16T18:54:18Z  
+Role match: agentic; Core match: genai, retrieval augmented generation, multi-agent
 
-### 45 · [Sr Staff Applied AI Research Engineer]() — Cisco
+### 42 · [Senior Machine Learning Engineer]() — Intuitive Surgical
 
-San Francisco, California, US · Agentic AI · 2026-12-26T00:00:00Z  
-Role match: applied ai; Core match: llm
+Sunnyvale, CA, us · Machine Learning · 2026-12-21T17:40:26Z  
+Role match: machine learning; Stack match: python, pytorch, tensorflow
 
