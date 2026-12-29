@@ -1,34 +1,39 @@
 # Daily AI/ML job shortlist
 
-Generated: 2026-12-28T02:52:03+00:00
-Matches: **62** · New since last run: **5**
+Generated: 2026-12-29T04:39:46+00:00
+Matches: **50** · New since last run: **6**
 
 Open `index.html` through a web server for filters and private browser-only tracking.
 
 ## Best new matches
 
-### 79 · [Senior Software Engineer – Enterprise Agentic AI Platform]() — Bosch Group
+### 74 · [Senior GenAI / Agentic AI Engineer (US, contract, client placements)]() — Rainkernel Technologies
 
-Sunnyvale, CA, us · Agentic AI · 2026-12-22T21:09:44Z  
-Role match: ai platform, agentic; Core match: llm, retrieval augmented generation, agentic ai, langgraph, mcp
+United States (USA) · Agentic AI · 2026-12-28T13:50:07Z  
+Role match: ai engineer, genai, agentic; Core match: genai, llm, agentic ai, mcp
 
-### 76 · [Staff Engineer – Agentic AI Enterprise Platform]() — Bosch Group
+### 59 · [Senior AI/ML Engineer](https://www.adzuna.com/details/6023546927?utm_medium=api&utm_source=aa2b179f) — Lululemon Athletica
 
-Sunnyvale, CA, us · Agentic AI · 2026-12-23T20:38:41Z  
-Role match: agentic; Core match: llm, retrieval augmented generation, agentic ai, multi-agent, langgraph
+Seattle, King County · AI / ML Platform · 2026-12-28T06:49:29Z  
+Role match: ml engineer; Core match: genai, llm, rag
 
-### 65 · [Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)(Remote Or Hybrid)]() — Target
+### 57 · [Senior Machine Learning Engineer / ML Engineer]() — Thinklusive
 
-Brooklyn Park, MN 55445 · Agentic AI · 2026-12-18T06:00:00Z  
-Role match: ai engineer, agentic; Core match: llm, retrieval augmented generation, langchain
+Irving, Texas, USA · RAG & Retrieval · 2026-12-28T20:45:45Z  
+Role match: machine learning, ml engineer; Core match: vector search
 
-### 51 · [Principal AI Consultant, Agentic Solutions]() — Atlas Technica
+### 57 · [Staff Engineer (Sr. Data Scientist – Applied AI)]() — ASM Tech Solutions
 
-Location not listed · Agentic AI · 2026-12-16T18:54:18Z  
-Role match: agentic; Core match: genai, retrieval augmented generation, multi-agent
+Addison, TX · RAG & Retrieval · 2026-12-19T12:44:19Z  
+Role match: applied ai; Core match: genai, llm, rag
 
-### 42 · [Senior Machine Learning Engineer]() — Intuitive Surgical
+### 50 · [Senior AI Engineer, AI.x](https://www.adzuna.com/details/6022723964?utm_medium=api&utm_source=aa2b179f) — The Charles Schwab Corporation
 
-Sunnyvale, CA, us · Machine Learning · 2026-12-21T17:40:26Z  
-Role match: machine learning; Stack match: python, pytorch, tensorflow
+San Francisco, California · GenAI / LLM · 2026-12-27T06:48:20Z  
+Role match: ai engineer; Core match: genai, llm
+
+### 49 · [Principal AI/ML Engineer](https://www.adzuna.com/details/6023547028?utm_medium=api&utm_source=aa2b179f) — Lululemon Athletica
+
+Seattle, King County · GenAI / LLM · 2026-12-28T06:49:30Z  
+Role match: ml engineer; Core match: generative ai
 
