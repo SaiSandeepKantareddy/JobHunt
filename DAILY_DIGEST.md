@@ -1,39 +1,54 @@
 # Daily AI/ML job shortlist
 
-Generated: 2026-12-29T04:39:46+00:00
-Matches: **50** · New since last run: **6**
+Generated: 2026-12-30T03:31:59+00:00
+Matches: **51** · New since last run: **9**
 
 Open `index.html` through a web server for filters and private browser-only tracking.
 
 ## Best new matches
 
-### 74 · [Senior GenAI / Agentic AI Engineer (US, contract, client placements)]() — Rainkernel Technologies
+### 71 · [Staff ML Engineer, AI Studio]() — Visa.wd5.myworkdayjobs.com/Visa Talent Portal
 
-United States (USA) · Agentic AI · 2026-12-28T13:50:07Z  
-Role match: ai engineer, genai, agentic; Core match: genai, llm, agentic ai, mcp
+US - Austin, TX · GenAI / LLM · 2026-12-28T00:00:00Z  
+Role match: ml engineer; Core match: generative ai, llm, rag, ai agent, multi-agent
 
-### 59 · [Senior AI/ML Engineer](https://www.adzuna.com/details/6023546927?utm_medium=api&utm_source=aa2b179f) — Lululemon Athletica
+### 68 · [Senior AI/ML Engineer/Architect]() — ScaleHealthTech LLC
 
-Seattle, King County · AI / ML Platform · 2026-12-28T06:49:29Z  
-Role match: ml engineer; Core match: genai, llm, rag
+Seattle, Washington, USA · RAG & Retrieval · 2026-12-29T16:26:59Z  
+Role match: ml engineer; Core match: generative ai, llm, rag, retrieval augmented generation, vector search
 
-### 57 · [Senior Machine Learning Engineer / ML Engineer]() — Thinklusive
+### 66 · [Lead AI/ML Engineer - Digital Experience - Remote]() — Ent Digital Experience
 
-Irving, Texas, USA · RAG & Retrieval · 2026-12-28T20:45:45Z  
-Role match: machine learning, ml engineer; Core match: vector search
+Eden Prairie, Minnesota, United States · RAG & Retrieval · 2026-12-29T00:00:00Z  
+Role match: ml engineer; Core match: generative ai, large language model, llm, rag, retrieval augmented generation
 
-### 57 · [Staff Engineer (Sr. Data Scientist – Applied AI)]() — ASM Tech Solutions
+### 66 · [Sr. AI/ML Engineer - Digital Experience - Remote]() — Ent Digital Experience
 
-Addison, TX · RAG & Retrieval · 2026-12-19T12:44:19Z  
-Role match: applied ai; Core match: genai, llm, rag
+Eden Prairie, Minnesota, United States · RAG & Retrieval · 2026-12-29T00:00:00Z  
+Role match: ml engineer; Core match: generative ai, large language model, llm, rag, retrieval augmented generation
 
-### 50 · [Senior AI Engineer, AI.x](https://www.adzuna.com/details/6022723964?utm_medium=api&utm_source=aa2b179f) — The Charles Schwab Corporation
+### 66 · [Senior AI ML Engineer]() — Optum
 
-San Francisco, California · GenAI / LLM · 2026-12-27T06:48:20Z  
-Role match: ai engineer; Core match: genai, llm
+Location not listed · Agentic AI · 2026-12-24T15:32:18Z  
+Role match: ml engineer; Core match: generative ai, genai, llm, agentic ai
 
-### 49 · [Principal AI/ML Engineer](https://www.adzuna.com/details/6023547028?utm_medium=api&utm_source=aa2b179f) — Lululemon Athletica
+### 63 · [Staff Machine Learning & MLOps Engineer]() — Tranzeal Incorporated
 
-Seattle, King County · GenAI / LLM · 2026-12-28T06:49:30Z  
-Role match: ml engineer; Core match: generative ai
+Irvine, CA · Agentic AI · 2026-12-23T11:52:16Z  
+Role match: machine learning; Core match: generative ai, rag, agentic ai
+
+### 46 · [Sr Backend and Cloud Infra AI Engineer - FedRamp]() — JetStream Security
+
+Santa Clara, CA · Machine Learning · 2026-12-28T20:50:36Z  
+Role match: ai engineer; Stack match: python, kubernetes, azure, aws, distributed systems
+
+### 43 · [Principal Founding Engineer, LLM Safety]() — Handshake
+
+San Francisco, CA · GenAI / LLM · 2026-12-28T22:16:56Z  
+Role match: llm; Core match: llm
+
+### 42 · [Founding Machine Learning / Research Engineer]() — recruitingfromscratch
+
+San Francisco, CA, Hybrid · Agentic AI · 2026-12-29T19:24:30Z  
+Role match: machine learning; Stack match: python, pytorch, multimodal
 
